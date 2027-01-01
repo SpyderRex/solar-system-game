@@ -47,10 +47,13 @@ class GameVM(private val app: Application) : AndroidViewModel(app) {
     /** From the drawing thread, after each picture. */
     fun after(dt: Double) {
         fps += (1 / max(dt, .001) - fps) * .05; sound.engine(if (f.mode == Mode.TRIP) 1.0 else f.thrust); if (frame++ % 5 != 0) return
-        val n = f.near; val tg = f.target; val at = f.abs; val tp = f.trip; hud = Hud(f.mode, n, f.nearKm, f.nearRatio, f.speed, w.utc, f.rate, f.paused, tg, tg?.let { b -> w.pos(b)?.let { (it - at).len() - b.mean } } ?: 0.0, tp?.to, tp?.let { it.total - it.s } ?: 0.0, r.zoom, fps.roundToInt())
+        tune(); val n = f.near; val tg = f.target; val at = f.abs; val tp = f.trip; hud = Hud(f.mode, n, f.nearKm, f.nearRatio, f.speed, w.utc, f.rate, f.paused, tg, tg?.let { b -> w.pos(b)?.let { (it - at).len() - b.mean } } ?: 0.0, tp?.to, tp?.let { it.total - it.s } ?: 0.0, r.zoom, fps.roundToInt())
         val close = f.nearRatio < (if (n.craft) 60.0 else if (n.kind == Kind.STAR) 40.0 else 30.0); if (close && f.mode != Mode.TRIP) { if (card !== n && closed !== n) card = n; if (f.nearRatio < 14 || n.craft) visit(n) } else if (f.mode != Mode.ORBIT || !close) { if (f.mode == Mode.TRIP || !close) { card = null; closed = null } }
         if (note != null && System.currentTimeMillis() - noteAt > 9000) note = null
     }
+    /** The size of the picture, as a share of the screen. It shrinks by itself when a phone can't keep up. */
+    @Volatile var share = 1f; var resize: ((Float) -> Unit)? = null; private var slow = 0; private var calm = 0
+    private fun tune() { if (calm > 0) { calm--; return }; if (fps < 38) slow++ else slow = max(0, slow - 2); if (slow > 24) { slow = 0; calm = 36; if (r.oct > 2f) r.oct -= 1f else if (share > .5f) { share = (share * .82f).coerceAtLeast(.5f); resize?.invoke(share) } } }
     private fun visit(b: Body) { if (b.id !in seen) { seen.add(b.id); prefs.edit().putStringSet("seen", seen.toSet()).apply(); if (seen.size > 1 && tour == null) say("New in your log: ${b.name}") } }
     fun say(s: String) { note = s; noteAt = System.currentTimeMillis() }
     private fun arrived(t: Flight.Trip) { val d = t.dist; if (d > 3e6) say("That trip took you ${Fmt.time(t.total)}. Light needs ${Fmt.time(d / LIGHT)}. A jetliner would take ${Fmt.time(d / 900 * 3600)}.") }

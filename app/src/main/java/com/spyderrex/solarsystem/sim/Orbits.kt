@@ -64,10 +64,11 @@ fun loadPlanets(s: InputStream): Map<String, Track> {
 /** Slowly changing orbits for every moon, a row each fifty days from 1990 to 2060. */
 class MoonTable(s: InputStream) {
     val b: ByteBuffer = s.buf(); val n = b.getInt(0); val rows = b.getInt(4); val t0 = b.getDouble(8) - 2451545.0; val step = b.getDouble(16); private val sz = 24 + rows * 24
-    private val w = DoubleArray(6)
+    // used from several threads at once, so nothing is shared
     fun a(i: Int) = b.getDouble(24 + i * sz)
     /** out: the direction of the mean place (for moons that keep one face to their planet) and the way the orbit's axis points. */
     fun at(i: Int, d: Double, out: Array<V3>? = null): V3 {
+        val w = DoubleArray(6)
         val o = 24 + i * sz; val a0 = b.getDouble(o); val l0 = b.getDouble(o + 8); val rate = b.getDouble(o + 16); val x = ((d - t0) / step).coerceIn(0.0, rows - 1.000001); val k = x.toInt(); val f = x - k
         val c0 = -.5 * f + f * f - .5 * f * f * f; val c1 = 1 - 2.5 * f * f + 1.5 * f * f * f; val c2 = .5 * f + 2 * f * f - 1.5 * f * f * f; val c3 = -.5 * f * f + .5 * f * f * f; val r = o + 24
         fun g(j: Int, c: Int) = b.getFloat(r + (j.coerceIn(0, rows - 1)) * 24 + c * 4).toDouble()

@@ -35,7 +35,9 @@ class Flight(val w: World) {
     /** A good place to look from: sunlight over one shoulder. */
     fun aim(b: Body, from: V3?): V3 {
         val at = w.pos(b) ?: return V3.X; val s = if (b.kind == Kind.STAR) ((from ?: V3(1.0, .3, .1)) - at).unit() else (-at).unit()
-        if (b.kind == Kind.STAR) return s * (b.big * viewFrom(b)); val side = (V3.Z cross s).unit(); val sg = if (from != null && ((from - at) dot side) < 0) -1.0 else 1.0
+        if (b.kind == Kind.STAR) return s * (b.big * viewFrom(b))
+        if (b.craft) w.bodies.filter { it.kind == Kind.PLANET || it.id == "moon" }.mapNotNull { c -> w.pos(c)?.let { c to (at - it).len() / c.big } }.minByOrNull { it.second }?.takeIf { it.second < 60 }?.let { (c, _) -> val o = (at - w.pos(c)!!).unit(); val x = (V3.Z cross o).unit(); return (o * .88 + s * .3 + x * .22 + V3.Z * .12).unit() * (b.big * viewFrom(b)) } // with the world it's visiting behind it
+        val side = (V3.Z cross s).unit(); val sg = if (from != null && ((from - at) dot side) < 0) -1.0 else 1.0
         return (s * .74 + side * (.62 * sg) + V3.Z * .26).unit() * (b.big * viewFrom(b))
     }
     private fun face(b: Body, o: V3): Quat { // at the middle from far off; lifting toward the horizon as you come down close

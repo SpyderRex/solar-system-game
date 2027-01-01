@@ -36,7 +36,7 @@ temp: 120 °C in sunlight, -130 °C at night, below -240 °C in some polar crate
 made: Pale anorthosite highlands, dark basalt plains, a rocky mantle and a small iron core
 air: None to speak of
 visit: Luna 2 (1959), twelve Apollo astronauts (1969-72), and landers and orbiters from many nations since. Artemis II carried people around it again in 2026
-about: Probably made from the wreckage when a Mars-sized world struck the young Earth about 4.5 billion years ago. It keeps one face toward us, and is drifting away at 3.8 centimeters a year, about as fast as fingernails grow.
+about: Probably made from the wreckage when a Mars-sized world struck the young Earth about 4.5 billion years ago. It keeps one face toward us, and is drifting away at 3.8 centimeters (an inch and a half) a year, about as fast as fingernails grow.
 know: You could fit every other planet in the solar system, side by side, into the gap between the Earth and the Moon when the Moon is at its farthest.
 @Mars
 kind: Rocky planet
@@ -267,7 +267,7 @@ temp: -178 °C at the cloud tops
 made: Hydrogen 96%, helium 3%, over metallic hydrogen and a wide, blurred core of rock and ice
 air: Hydrogen and helium with ammonia ice clouds; winds of 1,800 kilometers an hour
 visit: Pioneer 11, Voyager 1 and 2, Cassini (orbited 2004-17)
-about: The rings are 280,000 kilometers across and in most places only about ten meters thick: billions of pieces of nearly pure water ice, from dust grains to house-sized lumps. At the north pole the jet stream runs in a perfect hexagon.
+about: The rings are 280,000 kilometers across and in most places only about 10 meters thick: billions of pieces of nearly pure water ice, from dust grains to house-sized lumps. At the north pole the jet stream runs in a perfect hexagon.
 know: Saturn is less dense than water. The rings may be younger than the dinosaurs were, and they are slowly raining down.
 @Titan
 kind: Moon of Saturn
@@ -866,6 +866,7 @@ span: 3.7
 about: It searches the nearest and brightest stars for planets, from an orbit timed exactly to the Moon.
 @ISS
 kind: Space station, lived in since November 2, 2000
+des: ISS
 span: 109
 temp: Outside, 120 °C in sunlight and -160 °C in shadow; inside, 22 °C
 made: Aluminum, Kevlar and glass: 16 pressurized modules and about 420 tons

@@ -18,7 +18,7 @@ uniform mat4 uP; uniform vec3 uQ[3]; uniform float uFull; out vec3 vV; layout(lo
 void main(){ vec3 v= uFull>.5 ? vec3(a.x/uP[0][0],a.y/uP[1][1],-1.) : uQ[0]+uQ[1]*a.x+uQ[2]*a.y; vV=v; gl_Position= uFull>.5 ? vec4(a,0.,1.) : vec4(uP[0][0]*v.x,uP[1][1]*v.y,0.,-v.z); }
 """
     const val BODY_FS = H + LIB + """
-in vec3 vV; out vec4 o; uniform mat3 uB; uniform vec3 uO,uL,uR; uniform sampler2D uT,uN,uC,uE,uS; uniform vec4 uAir; uniform vec3 uTint; uniform float uHasN,uCl,uStyle,uRing,uTime,uTexel,uDetail,uLun,uCx,uBright; uniform vec2 uRr; uniform sampler2D uRg;
+in vec3 vV; out vec4 o; uniform mat3 uB; uniform vec3 uO,uL,uR; uniform sampler2D uT,uN,uC,uE,uS; uniform vec4 uAir; uniform vec3 uTint; uniform float uHasN,uCl,uStyle,uRing,uOct,uTime,uTexel,uDetail,uLun,uCx,uBright; uniform vec2 uRr; uniform sampler2D uRg;
 vec4 tex(sampler2D s,vec2 uv,vec2 gx,vec2 gy){ return textureGrad(s,uv,gx,gy); }
 void main(){
   vec3 d=normalize(uB*vV); float b=dot(d,uO); vec3 pp=uO-d*b; float p2=dot(pp,pp); float e=sqrt(p2); vec3 col=vec3(0.); float al=0.;
@@ -34,7 +34,7 @@ void main(){
     if(uHasN>.5){ vec3 m=tex(uN,uv,gx,gy).xyz*2.-1.; n=normalize(E*m.x+N*m.y+geo*max(m.z,.05)); }
     float close=smoothstep(uTexel*.9,uTexel*.12,foot)*uDetail; float hh=0.;
     if(close>0. && uStyle>.5){
-      if(uStyle<2.5){ float f=.55/uTexel; float amp=1.; for(int k=0;k<5;k++){ float fw=f*foot; if(fw>.7)break; float w=smoothstep(.7,.2,fw); vec3 q=h*f+float(k)*7.1; float r=uStyle<1.5?crater(q)*1.1+(vn(q*2.3)-.5)*.35:(vn(q)-.5)*.9+abs(vn(q*.7+3.)-.5)*.9; hh+=r*w*amp/f*(uStyle<1.5?1.:.38); c*=1.+(vn(q*1.7)-.5)*.16*w*close; f*=2.9; amp*=.92; }
+      if(uStyle<2.5){ float f=.55/uTexel; float amp=1.; for(int k=0;k<5;k++){ float fw=f*foot; if(fw>.7||float(k)>=uOct)break; float w=smoothstep(.7,.2,fw); vec3 q=h*f+float(k)*7.1; float r=uStyle<1.5?crater(q)*1.1+(vn(q*2.3)-.5)*.35:(vn(q)-.5)*.9+abs(vn(q*.7+3.)-.5)*.9; hh+=r*w*amp/f*(uStyle<1.5?1.:.2); c*=1.+(vn(q*1.7)-.5)*.16*w*close; f*=2.9; amp*=.92; }
         vec3 sx=dFdx(h),sy=dFdy(h); vec3 r1=cross(sy,geo),r2=cross(geo,sx); float det=dot(sx,r1); vec3 g=sign(det)*(dFdx(hh)*r1+dFdy(hh)*r2); n=normalize(abs(det)*n-g*close*1.5+geo*1e-20); }
       else if(uStyle<3.5){ float f=.35/uTexel; float s=0.; for(int k=0;k<4;k++){ float w=smoothstep(.8,.2,f*foot); vec3 q=h*vec3(f*.35,f*.35,f)+vec3(0.,0.,uTime*.02); s+=(vn(q+vn(q*.6)*2.)-.5)*w; f*=2.3; } c*=1.+s*.12*close; }
     }
@@ -67,10 +67,10 @@ void main(){ vec3 d=normalize(uB*vV); float b=dot(d,uO); vec3 pp=uO-d*b; float e
 layout(location=0) in vec3 a; layout(location=1) in vec3 n; layout(location=2) in vec4 c; uniform mat4 uM; uniform vec3 uS; out vec3 vP,vN,vC; void main(){ vP=a; vN=n; vC=c.rgb; gl_Position=uM*vec4(a*uS,1.); }
 """
     const val MESH_FS = H + LIB + """
-in vec3 vP,vN,vC; out vec4 o; uniform vec3 uL,uEye,uS,uTint,uGlowC; uniform sampler2D uT; uniform float uTex,uRock,uK,uAmb,uShiny; 
+in vec3 vP,vN,vC; out vec4 o; uniform vec3 uL,uEye,uS,uTint,uGlowC; uniform sampler2D uT; uniform float uOct,uTex,uRock,uK,uAmb,uShiny; 
 void main(){ vec3 n=normalize(vN); vec3 p=vP*uS; vec3 V=normalize(uEye-p); vec3 c=vC*vC*uTint; vec3 h=normalize(vP);
   if(uTex>.5){ vec2 uv=vec2(atan(h.y,h.x)*.15915494+.5,.5-asin(clamp(h.z,-1.,1.))*.31830989); vec2 gx=dFdx(uv),gy=dFdy(uv); float u2=fract(uv.x+.5); float ax=dFdx(u2),ay=dFdy(u2); if(abs(ax)<abs(gx.x))gx.x=ax; if(abs(ay)<abs(gy.x))gy.x=ay; vec3 t=textureGrad(uT,uv,gx,gy).rgb; c=t*t; }
-  if(uRock>.5){ vec3 q=vP*uK; float foot=length(fwidth(q)); float hh=0.,f=1.6; for(int k=0;k<6;k++){ float w=smoothstep(.8,.15,f*foot); if(w<=0.)break; hh+=(crater(q*f+float(k)*5.3)*.9+(vn(q*f*2.1)-.5)*.5)*w/f; c*=1.+(vn(q*f*1.3+4.)-.5)*.16*w; f*=2.6; } vec3 sx=dFdx(q),sy=dFdy(q); vec3 r1=cross(sy,n),r2=cross(n,sx); float det=dot(sx,r1); vec3 g=sign(det)*(dFdx(hh)*r1+dFdy(hh)*r2); n=normalize(abs(det)*n-g*.9+n*1e-20); }
+  if(uRock>.5){ vec3 q=vP*uK; float foot=length(fwidth(q)); float hh=0.,f=1.6; for(int k=0;k<6;k++){ float w=smoothstep(.8,.15,f*foot); if(w<=0.||float(k)>=uOct)break; hh+=(crater(q*f+float(k)*5.3)*.9+(vn(q*f*2.1)-.5)*.5)*w/f; c*=1.+(vn(q*f*1.3+4.)-.5)*.16*w; f*=2.6; } vec3 sx=dFdx(q),sy=dFdy(q); vec3 r1=cross(sy,n),r2=cross(n,sx); float det=dot(sx,r1); vec3 g=sign(det)*(dFdx(hh)*r1+dFdy(hh)*r2); n=normalize(abs(det)*n-g*.9+n*1e-20); }
   float m=max(dot(n,uL),0.); vec3 sh=shade(p,uL); float li=uRock>.5?mix(m,1.5*m/(m+max(dot(n,V),0.)+.1),.6):m; vec3 col=c*li*sh*1.15; if(uRock<.5){ vec3 r=normalize(uL+V); col+=(c*.6+.1)*pow(max(dot(n,r),0.),40.)*sh*uShiny; } col+=c*uAmb*(.6+.4*n.z)+uGlowC*c*max(-dot(n,normalize(p)),0.); 
   col=col/(1.+max(0.,max(col.r,max(col.g,col.b))-.8)*.55); o=vec4(pow(max(col,0.),vec3(.4545)),1.); }
 """

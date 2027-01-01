@@ -17,7 +17,7 @@ import javax.microedition.khronos.opengles.GL10
 
 class MainActivity : ComponentActivity() {
     private val vm: GameVM by viewModels(); private var view: GLSurfaceView? = null
-    override fun onCreate(b: Bundle?) { super.onCreate(b); window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON); WindowCompat.setDecorFitsSystemWindows(window, false); hide(); setContent { Screen(vm) { c -> GLSurfaceView(c).apply { setEGLContextClientVersion(3); setEGLConfigChooser(8, 8, 8, 0, 24, 0); preserveEGLContextOnPause = true; setRenderer(Painter(vm)); view = this } } } }
+    override fun onCreate(b: Bundle?) { super.onCreate(b); window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON); WindowCompat.setDecorFitsSystemWindows(window, false); hide(); setContent { Screen(vm) { c -> GLSurfaceView(c).apply { setEGLContextClientVersion(3); setEGLConfigChooser(8, 8, 8, 0, 24, 0); preserveEGLContextOnPause = true; setRenderer(Painter(vm)); view = this; val g = this; fun fit(k: Float) { val m = c.resources.displayMetrics; val w = maxOf(m.widthPixels, m.heightPixels); val h = minOf(m.widthPixels, m.heightPixels); val s = k * minOf(1f, 1080f / h); if (s < .99f) g.holder.setFixedSize((w * s).toInt(), (h * s).toInt()) }; fit(vm.share); vm.resize = { k -> g.post { fit(k) } } } } } }
     private fun hide() { WindowInsetsControllerCompat(window, window.decorView).apply { hide(WindowInsetsCompat.Type.systemBars()); systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE } }
     override fun onWindowFocusChanged(f: Boolean) { super.onWindowFocusChanged(f); if (f) hide() }
     override fun onResume() { super.onResume(); view?.onResume(); vm.sound.play() }

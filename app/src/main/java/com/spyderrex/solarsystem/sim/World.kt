@@ -178,7 +178,7 @@ class World(private val open: (String) -> InputStream) {
     }
     /** Search every name there is. */
     fun find(q: String, most: Int = 60): List<Body> {
-        val k = q.trim().lowercase(); if (k.length < 2) return emptyList(); val a = bodies.filter { it.name.lowercase().contains(k) || it.info["des"]?.lowercase()?.contains(k) == true }.sortedBy { (if (it.name.lowercase().startsWith(k)) 0 else 1) * 1000 + it.name.length }
+        val k = q.trim().lowercase(); if (k.length < 2) return emptyList(); val a = bodies.filter { it.name.lowercase().contains(k) || it.info["des"]?.lowercase()?.contains(k) == true }.sortedBy { (if (it.info["des"]?.lowercase() == k) 0 else if (it.name.lowercase().startsWith(k)) 1 else 2) * 1000 + it.name.length }
         val out = LinkedHashSet(a); val s1 = ArrayList<Int>(); for (i in 0 until small.n) { if (small.name(i).lowercase().contains(k)) { s1.add(i); if (s1.size > 400) break } }; s1.sortedBy { small.name(it).length }.forEach { if (out.size < most) out.add(wake(it)) }
         for (i in sats.name.indices) { if (out.size >= most + 30) break; if (sats.name[i].lowercase().contains(k)) out.add(wakeSat(i)) }; return out.toList()
     }

@@ -30,7 +30,7 @@ import kotlin.math.*
         val k = b.kids.filter { !it.craft }.sortedByDescending { it.mean }; if (k.isNotEmpty() && b.kind != Kind.STAR) { Spacer(Modifier.height(14.dp)); T("Its moons", 16, Ice); for (m in k.take(24)) Item(vm, m); if (k.size > 24) { Spacer(Modifier.height(8.dp)); Btn("See all ${k.size}") { vm.atlasGroup = k[0].group; vm.page = Page.ATLAS } } }
         val c = b.kids.filter { it.craft && it.sat < 0 }; if (c.isNotEmpty() && b.kind != Kind.STAR) { Spacer(Modifier.height(14.dp)); T("Spacecraft here", 16, Ice); for (m in c) Item(vm, m) }
         if (b.guess) { Spacer(Modifier.height(10.dp)); T("Nobody has measured how big this is, so its size is worked out from how bright it looks.", 12, Faint) }
-        if (b.id in setOf("m701", "m702", "m703", "m704", "m705", "m801", "pluto", "m901")) { Spacer(Modifier.height(10.dp)); T("The smooth, blank part has never been photographed. It was night there when the only spacecraft went by.", 12, Faint) }
+        if (b.id in setOf("m701", "m702", "m703", "m704", "m705", "m801", "pluto", "m901")) { Spacer(Modifier.height(10.dp)); T("The smooth, blank part has never been photographed. It was night there when the only spacecraft went by, in ${if (b.id == "pluto" || b.id == "m901") "2015" else if (b.id == "m801") "1989" else "1986"}. Turn the clock back to that year and come again, and the Sun will be on the side it saw.", 12, Faint) }
     }
 }
 @Composable private fun Item(vm: GameVM, b: Body, sub: String? = null) = Row(Modifier.fillMaxWidth().heightIn(min = 50.dp).clickable { vm.profile(b) }.padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
