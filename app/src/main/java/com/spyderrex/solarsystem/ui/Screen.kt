@@ -55,7 +55,7 @@ internal fun Modifier.solid() = this.pointerInput(Unit) { awaitPointerEventScope
 
 @Composable private fun Labels(vm: GameVM) {
     val tm = rememberTextMeasurer(400); var tick by remember { mutableStateOf(0L) }; LaunchedEffect(Unit) { while (true) withFrameNanos { tick = it } }; val hide = vm.page != Page.NONE && vm.page != Page.PROFILE
-    Canvas(Modifier.fillMaxSize()) { tick; if (hide) return@Canvas; val d = density; val taken = ArrayList<Rect>(); taken.add(Rect(size.width * .34f, 0f, size.width, 60 * d)); taken.add(Rect(0f, 0f, 320 * d, if (vm.card != null && vm.hud.mode == Mode.ORBIT && vm.tour == null || vm.place != null) 270 * d else 76 * d)); taken.add(Rect(size.width * .36f, size.height - 74 * d, size.width * .64f, size.height))
+    Canvas(Modifier.fillMaxSize()) { tick; if (hide) return@Canvas; val d = density; val taken = ArrayList<Rect>(); taken.add(Rect(size.width * .34f, 0f, size.width, 60 * d)); taken.add(Rect(0f, 0f, 290 * d, if (vm.card != null && vm.hud.mode == Mode.ORBIT && vm.tour == null || vm.place != null) 270 * d else 76 * d)); taken.add(Rect(size.width * .36f, size.height - 74 * d, size.width * .64f, size.height))
         for (g in vm.r.tags) { val x = g.x * size.width; val y = g.y * size.height; val c = when (g.kind) { 1 -> Amber; 2 -> Color(0xFF9FE8D0); 3 -> Color(0xFFE6DCC8); 4 -> Color(0xFFF7B6A0); 5 -> Color(0x997FA4D8); 6 -> Color(0xFF93A7BE); else -> Color(0xFFC9DCEC) }; val l = tm.measure(g.text, st(if (g.kind == 1) 14 else if (g.kind in 3..6) 11 else 12, c, if (g.kind == 1) FontWeight.Medium else FontWeight.Normal)); val s = if (g.sub.isNotEmpty() && g.kind != 3) tm.measure(g.sub, st(10, c.copy(alpha = .7f))) else null
             val w = max(l.size.width, s?.size?.width ?: 0).toFloat(); val h = l.size.height + (s?.size?.height ?: 0) * .9f; val mid = g.kind in 3..6; val px = if (mid) x - w / 2 else x + 8 * d; val py = if (g.kind == 4) y + 5 * d else if (mid) y - h / 2 else y - h - 4 * d; val box = Rect(px - 3 * d, py - d, px + w + 3 * d, py + h); if (px < 0 && g.kind != 1 || px + w > size.width || taken.any { it.overlaps(box) }) { if (g.kind != 1 || taken.take(3).any { it.overlaps(box) }) continue }; taken.add(box)
             val sh = Shadow(Color.Black, Offset(0f, 0f), 4 * d); drawText(l, topLeft = Offset(px, py), shadow = sh); if (s != null) drawText(s, topLeft = Offset(px, py + l.size.height * .92f), shadow = sh); if (g.kind == 4) drawCircle(c, 2.5f * d, Offset(x, y)); if (!mid) drawLine(c.copy(alpha = .5f), Offset(x + 1.5f * d, y - 1.5f * d), Offset(x + 7 * d, y - 6 * d), d) }
@@ -72,8 +72,8 @@ internal fun Modifier.solid() = this.pointerInput(Unit) { awaitPointerEventScope
 
 @Composable private fun BoxScope.Glass(vm: GameVM) {
     val h = vm.hud; val n = h.near ?: return
-    Column(Modifier.align(Alignment.TopStart).padding(start = 18.dp, top = 12.dp).width(290.dp)) {
-        Column(Modifier.glass().padding(horizontal = 14.dp, vertical = 8.dp)) { T(if (h.trip != null) "On the way" else n.name, 24, w = FontWeight.Light, lines = 1)
+    Column(Modifier.align(Alignment.TopStart).padding(start = 18.dp, top = 12.dp).width(262.dp)) {
+        Column(Modifier.glass().padding(horizontal = 14.dp, vertical = 8.dp)) { T(if (h.trip != null) "On the way" else n.name, if (h.trip == null && n.name.length > 16) 18 else 24, w = FontWeight.Light, lines = 1)
         T(if (h.trip != null) "to ${h.trip.name}" else if (h.ratio > 60) "${Fmt.far(h.km)} away" else "${Fmt.far(h.km)} " + (if (n.craft) "away" else if (n.kind == Kind.STAR) "above the surface" else "up"), 14, Dim)
         if (h.mode != Mode.ORBIT || h.speed > .5) T(Fmt.speed(abs(h.speed)) + (if (abs(h.speed) > LIGHT) "  (faster than light)" else ""), 14, if (abs(h.speed) > LIGHT) Amber else Ice); if (h.zoom > 1.05) T("Zoom ${Fmt.g(h.zoom)}×", 13, Ice) }
         Spacer(Modifier.height(8.dp)); val c = vm.card; val pl = vm.place

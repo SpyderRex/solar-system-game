@@ -35,7 +35,7 @@ class GameVM(private val app: Application) : AndroidViewModel(app) {
         val mem = android.app.ActivityManager.MemoryInfo().also { (app.getSystemService(android.content.Context.ACTIVITY_SERVICE) as android.app.ActivityManager).getMemoryInfo(it) }; opt.map = prefs.getInt("map", if (mem.totalMem > 5.5e9) 4096 else if (mem.totalMem > 2.5e9) 2048 else 1024); sound.on = prefs.getBoolean("sound", true); seen.addAll(prefs.getStringSet("seen", emptySet())!!)
         thread(name = "load", priority = 7) { try {
             val a = app.assets; w = World { a.open(it) }; w.set((System.currentTimeMillis() / 86400000.0) - 10957.5 + DT); f = Flight(w); for (b in w.bodies) w.pos(b); f.start(); r = Renderer(f, { a.open(it) }, ::load, bg, opt); java.io.File(app.filesDir, "sats.tle").let { if (it.exists()) try { w.sats.refresh(it.readText()) } catch (_: Exception) { } }
-            f.onArrive = { t -> arrived(t) }; ready = true } catch (e: Throwable) { failed = e.toString() } }
+            f.onArrive = { t -> arrived(t) }; ready = true; if (seen.size < 2) say("Drag to go around. Pinch to come closer. Tap a name to pick it, then fly there.") } catch (e: Throwable) { failed = e.toString() } }
     }
     private fun load(n: String, most: Int): Pix? {
         val o = BitmapFactory.Options(); o.inJustDecodeBounds = true; app.assets.open("tex/$n").use { BitmapFactory.decodeStream(it, null, o) }; var k = 1; while (o.outWidth / k > most) k *= 2; val q = BitmapFactory.Options().apply { inSampleSize = k; inPreferredConfig = Bitmap.Config.ARGB_8888; inPremultiplied = false }
@@ -58,7 +58,7 @@ class GameVM(private val app: Application) : AndroidViewModel(app) {
     fun say(s: String) { note = s; noteAt = System.currentTimeMillis() }
     private fun arrived(t: Flight.Trip) { val d = t.dist; if (d > 3e6) say("That trip took you ${Fmt.time(t.total)}. Light needs ${Fmt.time(d / LIGHT)}. A jetliner would take ${Fmt.time(d / 900 * 3600)}.") }
 
-    fun go(b: Body) { page = Page.NONE; place = null; if (b.small >= 0 || b.sat >= 0 || true) run { if (!f.canGo(b)) say("${b.name} isn't there on this date. Turn the clock to when it was flying.") else f.go(b) } }
+    fun go(b: Body) { page = Page.NONE; place = null; tour = null; if (b.small >= 0 || b.sat >= 0 || true) run { if (!f.canGo(b)) say("${b.name} isn't there on this date. Turn the clock to when it was flying.") else f.go(b) } }
     fun aim(b: Body) { run { f.target = b } }
     fun profile(b: Body) { shown = b; page = Page.PROFILE }
     fun hideCard() { closed = card; card = null }

@@ -108,7 +108,7 @@ class World(private val open: (String) -> InputStream) {
         is MoonRow -> (if (o.bary) tracks["pluto"]!!.at(d) else if (now) pos(b.parent!!) else at(b.parent!!, d))?.plus(moons.at(o.i, d, if (now) b.dirs else null))
         is SmallRow -> small.at(o.i, d)
         is Ring -> (if (now) pos(b.parent!!) else at(b.parent!!, d))?.plus(ring(o, d))
-        is Sat -> (if (now) pos(earth) else at(earth, d))?.plus(o.tle.at(d - DT))
+        is Sat -> if (LIFE[b.id]?.let { d < it[0] || d > it[1] } == true) null else (if (now) pos(earth) else at(earth, d))?.plus(o.tle.at(d - DT))
         is Flown -> flown(o, d, now)
     }
     private fun kin(i: Int, d: Double) = small.at(i, d)
@@ -202,6 +202,8 @@ class World(private val open: (String) -> InputStream) {
     companion object {
         fun tle(e: DoubleArray) = Tle(e[0] - 2451545.0, Math.toRadians(e[1]), Math.toRadians(e[2]), e[3], Math.toRadians(e[4]), Math.toRadians(e[5]), e[6], e[7])
         val AST = mapOf("sun" to AB.Sun, "mercury" to AB.Mercury, "venus" to AB.Venus, "earth" to AB.Earth, "moon" to AB.Moon, "mars" to AB.Mars, "jupiter" to AB.Jupiter, "saturn" to AB.Saturn, "uranus" to AB.Uranus, "neptune" to AB.Neptune, "pluto" to AB.Pluto)
+        /** When each one was launched, and roughly when it's expected to come down. */
+        private val LIFE = mapOf("iss" to doubleArrayOf(-406.0, 11323.0), "tiangong" to doubleArrayOf(7788.0, 14000.0), "hubble" to doubleArrayOf(-3539.0, 13500.0))
         val FLIP = setOf("m701", "m702", "m703", "m704", "m705", "m715", "m801")
         /** Poles and starting angles that somebody has measured: RA, Dec, W0, and degrees a day. */
         val AXES = mapOf("ceres" to doubleArrayOf(291.42, 66.76, 170.65, 952.1532), "vesta" to doubleArrayOf(309.03, 42.23, 285.39, 1617.3329), "eros" to doubleArrayOf(11.35, 17.22, 326.07, 1639.38865), "itokawa" to doubleArrayOf(90.53, -66.3, 0.0, 712.143), "ida" to doubleArrayOf(168.76, -87.12, 274.05, 1864.628), "gaspra" to doubleArrayOf(9.47, 26.7, 83.67, 1226.9114), "lutetia" to doubleArrayOf(52.0, 12.0, 94.0, 1057.7515), "steins" to doubleArrayOf(91.0, -62.0, 321.76, 1428.09917), "pallas" to doubleArrayOf(33.0, -3.0, 38.0, 1105.8036), "bennu" to doubleArrayOf(85.65, -60.17, 0.0, 2011.0), "ryugu" to doubleArrayOf(96.4, -66.4, 0.0, 1132.0), "67p" to doubleArrayOf(69.54, 64.11, 114.69, 696.543884), "haumea" to doubleArrayOf(285.1, -10.6, 0.0), "quaoar" to doubleArrayOf(259.8, 53.5, 0.0), "chariklo" to doubleArrayOf(151.03, 41.81, 0.0), "psyche" to doubleArrayOf(34.0, -8.0, 0.0), "didymos" to doubleArrayOf(78.0, -71.6, 0.0))

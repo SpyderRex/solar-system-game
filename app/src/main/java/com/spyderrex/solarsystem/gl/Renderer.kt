@@ -102,7 +102,7 @@ class Renderer(val f: Flight, open: (String) -> InputStream, load: (String, Int)
         G.glBlendFunc(G.GL_ONE, G.GL_ONE); dot.use(); dot.m4("uPV", pv()); val s = H / 1080f
         if (opt.dots && !smallT.isNaN()) { dot.f("uMode", 1f); dot.v("uOff", eye * (1 / AU)); dot.f("uDt", w.t - smallT); dot.f("uPx", s); dot.f("uMax", 90f); dot.f("uNear", .05f); smalls.draw(G.GL_POINTS) }
         val e = w.pos(w.earth)!!; val de = (eye - e).len()
-        if (opt.satellites && de < 9e5 && abs(f.rate) < 20000) {
+        if (opt.satellites && de < 9e5 && w.utc - w.sats.newest in -900.0..1200.0 && abs(f.rate) < 20000) {
             freshSat?.let { (a, t) -> freshSat = null; satPile.set(a, a.size / 11); satT = t }
             if ((satT.isNaN() || abs(w.t - satT) * DAY > 25) && busySat.compareAndSet(false, true)) { val t = w.t + f.rate / DAY * .15; bg.execute { try { val r = satellites(t); post.add { freshSat = r } } finally { busySat.set(false) } } }
             if (!satT.isNaN() && abs(w.t - satT) * DAY < 6000) { dot.f("uMode", 1f); dot.v("uOff", (eye - e) * 1e-3); dot.f("uDt", (w.t - satT) * DAY); dot.f("uPx", s); dot.f("uMax", 900f); dot.f("uNear", 3f); satPile.draw(G.GL_POINTS) }
