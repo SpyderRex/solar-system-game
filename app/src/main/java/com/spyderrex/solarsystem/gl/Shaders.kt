@@ -43,7 +43,7 @@ void main(){
     vec3 sh=shade(h*uR,uL);
     if(uRing>.5 && uL.z*h.z<0.){ vec3 q=h*uR; float tt=-q.z/uL.z; float r=length(q.xy+uL.xy*tt); float k=(r-uRr.x)/(uRr.y-uRr.x); if(k>0.&&k<1.) sh*=1.-.85*texture(uRg,vec2(k,.5)).a; }
     if(uStyle>3.5){ // Earth
-      float w=texture(uS,uv).r; vec3 hv=normalize(uL+V); float gl=pow(max(dot(geo,hv),0.),140.)*w*.75+pow(max(dot(geo,hv),0.),14.)*w*.06; c=mix(vec3(dot(c,vec3(.3,.6,.1))),c,1.25)*1.2+vec3(.002,.007,.016)*w; vec3 lights=tex(uE,uv,gx,gy).rgb; lights*=lights*3.; 
+      float w=texture(uS,uv).r; vec3 hv=normalize(uL+V); float gl=pow(max(dot(geo,hv),0.),140.)*w*.75+pow(max(dot(geo,hv),0.),14.)*w*.06; c=mix(vec3(dot(c,vec3(.3,.6,.1))),c,1.25)*1.2+vec3(.002,.007,.016)*w; vec3 lights=tex(uE,uv,gx,gy).rgb; lights=vec3(dot(lights,vec3(.5,.35,.15))); lights*=lights*3.2; if(close>0.){ float ln=vn(h*(.5/uTexel))*vn(h*(1.7/uTexel)+5.)*2.6; lights*=mix(1.,ln*ln*1.4,close); } 
       float cl=0.; if(uCl>.5){ vec2 cu=vec2(uv.x+uCx,uv.y); cl=tex(uC,cu,gx,gy).r; if(close>0.){ float f=.3/uTexel,s=0.; for(int k=0;k<4;k++){ s+=(vn(h*f+vec3(uTime*.01))-.5)*smoothstep(.8,.2,f*foot); f*=2.4; } cl=clamp(cl+s*.3*close*smoothstep(.02,.3,cl),0.,1.); } cl=smoothstep(.06,1.05,cl); vec2 su=cu-vec2(dot(uL,E),-dot(uL,N))*.0012/max(g0,.2); float cs=tex(uC,su,gx,gy).r; c*=1.-.45*cs; gl*=1.-cl; }
       col=c*li*sh+gl*li*sh*vec3(1.,.93,.8); col=mix(col,vec3(.93,.96,1.)*li*sh*.8,cl*.95); col+=lights*vec3(1.,.72,.4)*smoothstep(.06,-.12,g0)*(1.-cl*.8)*1.6;
     } else { if(uCl>.5){ float cl=tex(uC,vec2(uv.x+uCx,uv.y),gx,gy).r; c=mix(c,vec3(.85,.86,.9),cl*.5); } col=c*li*sh; }

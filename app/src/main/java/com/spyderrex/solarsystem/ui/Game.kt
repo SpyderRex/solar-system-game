@@ -68,7 +68,7 @@ class GameVM(private val app: Application) : AndroidViewModel(app) {
     fun now() { setTime(System.currentTimeMillis() / 86400000.0 - 10957.5); run { f.rate = 1.0; f.paused = false } }
     fun faster(d: Int) { run { val i = RATES.indexOfFirst { it >= abs(f.rate) * .99 }.coerceAtLeast(0); val sg = if (f.rate < 0) -1 else 1; f.rate = sg * RATES[(i + d).coerceIn(0, RATES.size - 1)]; f.paused = false } }
 
-    fun startTour(t: Tour) { tour = t; stop = 0; page = Page.NONE; play() }
+    fun startTour(t: Tour) { if (t.stops[0].day == null) now(); tour = t; stop = 0; page = Page.NONE; play() }
     fun next(d: Int) { val t = tour ?: return; val n = stop + d; if (n >= t.stops.size) { tour = null; run { f.rate = 1.0 }; return }; stop = max(0, n); play() }
     private fun play() { val s = tour!!.stops[stop]; run { f.rate = 1.0; f.paused = false; if (s.day != null) { val u = if (s.day == Tours.NOW) System.currentTimeMillis() / 86400000.0 - 10957.5 else s.day; w.set(u + DT); for (b in w.bodies) w.pos(b) }; val b = w.byId[s.body]!!; if (s.day != null && s.day != Tours.NOW || (f.target === b && f.mode == Mode.ORBIT)) { f.put(b); f.target = b; if (s.far > 0) { val a = f.surface(b, f.p.unit()) / b.big; f.pinch((f.far - a) / max(1e-9, s.far - a)) }; if (s.side != null) { val u = -(w.pos(b)!!); f.az = atan2(u.y, u.x) + Math.toRadians(s.side) ; f.el = .12 } } else f.go(b); f.rate = s.rate; f.trip?.let { } } }
 
