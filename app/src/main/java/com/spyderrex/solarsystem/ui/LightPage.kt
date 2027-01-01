@@ -49,4 +49,5 @@ private const val STAR = 4.2465 * 9.4607304725808e12
     }
 }
 private val MONTH = listOf("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
-private fun Modifier.pointerInputSlide(n: Int, set: (Int) -> Unit) = this.pointerInput(n) { awaitEachGesture { val d = awaitFirstDown(); fun at(x: Float) = set((x / size.width * (n - 1)).roundToInt().coerceIn(0, n - 1)); d.consume(); at(d.position.x); while (true) { val e = awaitPointerEvent(); val c = e.changes.firstOrNull { it.id == d.id } ?: break; if (!c.pressed) break; c.consume(); at(c.position.x) } } }
+private fun Modifier.pointerInputSlide(n: Int, set: (Int) -> Unit) = this.pointerInput(n) { awaitEachGesture { val d = awaitFirstDown(); fun at(x: Float) = set((x / size.width * (n - 1)).roundToInt().coerceIn(0, n - 1))
+    d.consume(); at(d.position.x); while (true) { val e = awaitPointerEvent(); val c = e.changes.firstOrNull { it.id == d.id } ?: break; if (!c.pressed) break; c.consume(); at(c.position.x) } } }
