@@ -1,0 +1,3 @@
+01-01 02:03:46.576  3646  3646 I SolTest : fps 24 ORBIT near Earth tgt null clean false v 0.0
+01-01 02:04:37.167  3646  3646 I SolTest : fps 10 ORBIT near Earth tgt null clean false v 0.0
+01-01 02:04:45.711  3646  3646 I SolTest : fps 10 ORBIT near Earth tgt null clean false v 0.0
