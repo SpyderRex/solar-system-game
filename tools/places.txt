@@ -1,0 +1,57 @@
+moon|Apollo 11: Tranquility Base|0.67|23.47|0|landing|Neil Armstrong and Buzz Aldrin, July 20, 1969: the first people on another world.
+moon|Apollo 12|-3.01|-23.42|0|landing|Pete Conrad and Alan Bean, November 1969. They landed within walking distance of Surveyor 3.
+moon|Apollo 14|-3.65|-17.47|0|landing|Alan Shepard and Edgar Mitchell, February 1971. Shepard hit two golf balls.
+moon|Apollo 15|26.13|3.63|0|landing|David Scott and James Irwin, July 1971, with the first car on the Moon.
+moon|Apollo 16|-8.97|15.50|0|landing|John Young and Charles Duke, April 1972, in the highlands.
+moon|Apollo 17|20.19|30.77|0|landing|Gene Cernan and Harrison Schmitt, December 1972. Nobody has walked there since.
+moon|Luna 9|7.08|-64.37|0|landing|The first soft landing on another world, February 1966.
+moon|Chang'e 4|-45.44|177.60|0|landing|The first landing on the far side, January 2019.
+moon|Chang'e 6|-41.64|-153.99|0|landing|Brought home the first rocks from the far side, June 2024.
+moon|Chandrayaan-3|-69.37|32.32|0|landing|India's first landing, near the south pole, August 2023.
+mars|Viking 1|22.48|-49.97|0|landing|July 1976: the first long mission on the ground of Mars.
+mars|Viking 2|47.97|134.26|0|landing|September 1976. It photographed morning frost.
+mars|Pathfinder and Sojourner|19.13|-33.22|0|landing|July 1997, with the first rover on Mars.
+mars|Spirit|-14.57|175.47|0|landing|A rover built for 90 days that lasted six years.
+mars|Opportunity|-1.95|-5.53|0|landing|A rover built for 90 days that lasted fourteen years and drove a marathon.
+mars|Phoenix|68.22|-125.75|0|landing|In 2008 it dug up ice and saw snow fall.
+mars|Curiosity|-4.59|137.44|0|landing|Exploring Gale crater, once a lake, since August 2012.
+mars|InSight|4.50|135.62|0|landing|It listened to more than 1,300 marsquakes, 2018 to 2022.
+mars|Perseverance and Ingenuity|18.44|77.45|0|landing|Since February 2021. Ingenuity was the first aircraft to fly on another world.
+mars|Zhurong|25.07|109.93|0|landing|China's first Mars rover, May 2021.
+venus|Venera 7|-5|-9|0|landing|The first landing on another planet to send word back, December 1970.
+venus|Venera 9|31.01|-68.36|0|landing|The first picture from the ground of another planet, October 1975.
+venus|Venera 13|-7.5|-57|0|landing|Lasted 127 minutes in March 1982 and sent color pictures and the sound of the wind.
+m606|Huygens|-10.25|167.68|0|landing|January 14, 2005: the most distant landing ever made.
+mercury|MESSENGER's end|54.44|-149.9|0|landing|It ran out of fuel and struck here on April 30, 2015.
+earth|North America|45|-100|0|land|
+earth|South America|-15|-58|0|land|
+earth|Africa|5|20|0|land|
+earth|Europe|50|18|0|land|
+earth|Asia|47|90|0|land|
+earth|Australia|-25|134|0|land|
+earth|Antarctica|-82|0|0|land|
+earth|Greenland|73|-41|0|land|
+earth|Pacific Ocean|5|-150|0|ocean|
+earth|Atlantic Ocean|25|-42|0|ocean|
+earth|Indian Ocean|-20|78|0|ocean|
+earth|Southern Ocean|-62|110|0|ocean|
+earth|Arctic Ocean|86|-160|0|ocean|
+earth|Himalaya|28.5|84|0|mountain|Still rising, about a centimeter a year, as India pushes into Asia.
+earth|Sahara|23|10|0|region|The largest hot desert. It was green about 6,000 years ago.
+earth|Amazon|-5|-62|0|region|The largest rainforest, home to about one in ten of all known species.
+earth|Grand Canyon|36.1|-112.1|0|canyon|The Colorado River cut through nearly two billion years of rock.
+earth|Chicxulub|21.4|-89.5|180|crater|Where the asteroid that ended the age of dinosaurs hit, 66 million years ago. Most of it is buried.
+earth|Mariana Trench|11.35|142.2|0|trough|The deepest place in the ocean, nearly 11 kilometers down.
+earth|Chicago|41.9|-87.6|0|city|
+earth|New York|40.7|-74|0|city|
+earth|Los Angeles|34.05|-118.25|0|city|
+earth|London|51.5|-.1|0|city|
+earth|Cairo|30.05|31.25|0|city|
+earth|Tokyo|35.7|139.7|0|city|
+earth|Delhi|28.6|77.2|0|city|
+earth|Sydney|-33.9|151.2|0|city|
+earth|São Paulo|-23.5|-46.6|0|city|
+earth|Lagos|6.5|3.4|0|city|
+earth|Kennedy Space Center|28.57|-80.65|0|city|Every person who has gone to the Moon left from here.
+earth|Baikonur|45.96|63.3|0|city|Sputnik and Yuri Gagarin left from here.
+jupiter|Great Red Spot|-22|-55|15000|storm|A storm wider than Earth that has been blowing for at least 150 years.

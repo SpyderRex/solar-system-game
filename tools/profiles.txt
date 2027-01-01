@@ -1,0 +1,883 @@
+@Sun
+kind: Star, type G2V
+temp: 5,500 °C at the surface; 15 million °C at the core; over 1 million °C in the corona
+made: Hydrogen 73%, helium 25%, and about 2% heavier elements, by mass
+air: Photosphere, chromosphere and a vast, thin corona that blows outward as the solar wind
+visit: Parker Solar Probe has flown through its corona; SOHO, Solar Orbiter and others watch it day and night
+about: Everything else here is leftovers. The Sun holds 99.86% of the mass of the whole solar system. Every second its core turns about 600 million tons of hydrogen into helium, and the light from that work takes tens of thousands of years or more to struggle to the surface, then 8 minutes 20 seconds to reach Earth.
+know: The corona is hundreds of times hotter than the surface beneath it. Nobody is completely sure why.
+@Mercury
+kind: Rocky planet
+temp: 430 °C by day, -180 °C by night
+made: An iron core about 85% as wide as the planet, under a thin rocky mantle and crust
+air: Almost none: a trace of oxygen, sodium, hydrogen, helium and potassium
+visit: Mariner 10 (1974-75), MESSENGER (orbited 2011-15), BepiColombo (in orbit since November 2026)
+about: The smallest planet and the fastest, circling the Sun in 88 days. It turns so slowly that one day, from sunrise to sunrise, lasts 176 Earth days: two of its own years. With no air to hold heat, it swings through the widest temperatures of any planet.
+know: There is water ice on Mercury, in polar craters whose floors have not seen sunlight for billions of years.
+@Venus
+kind: Rocky planet
+temp: 465 °C everywhere, day and night
+made: Volcanic basalt over a rocky mantle and an iron core
+air: Carbon dioxide 96.5%, nitrogen 3.5%, with clouds of sulfuric acid; the pressure is 92 times Earth's
+visit: Mariner 2 (1962), the Soviet Venera landers (1970-82), Magellan's radar (1990-94), Venus Express, Akatsuki
+about: Nearly Earth's twin in size, and nothing like it in any other way. A runaway greenhouse has made it the hottest planet, hotter than Mercury though it is twice as far from the Sun. It spins backward, so slowly that its day is longer than its year.
+know: The longest any lander has survived on the surface is a little over two hours: Venera 13, in 1982.
+@Earth
+kind: Rocky planet
+temp: 15 °C on average; from -89 °C to 57 °C
+made: Silicate rock over an iron-nickel core; 71% of the surface is ocean
+air: Nitrogen 78%, oxygen 21%, argon 0.9%, and a little carbon dioxide and water vapor
+visit: You live here
+about: The only place anywhere known to be alive. Its liquid oceans, its oxygen air and its moving plates all depend on one another, and all of them would look very strange to a visitor from any other world on this map.
+know: Every person you have ever heard of was born on this one dot, except that a few have been off it for a little while. The farthest any have gone is just past the Moon.
+@Moon
+kind: Earth's only natural moon
+temp: 120 °C in sunlight, -130 °C at night, below -240 °C in some polar craters
+made: Pale anorthosite highlands, dark basalt plains, a rocky mantle and a small iron core
+air: None to speak of
+visit: Luna 2 (1959), twelve Apollo astronauts (1969-72), and landers and orbiters from many nations since. Artemis II carried people around it again in 2026
+about: Probably made from the wreckage when a Mars-sized world struck the young Earth about 4.5 billion years ago. It keeps one face toward us, and is drifting away at 3.8 centimeters a year, about as fast as fingernails grow.
+know: You could fit every other planet in the solar system, side by side, into the gap between the Earth and the Moon when the Moon is at its farthest.
+@Mars
+kind: Rocky planet
+temp: -63 °C on average; 20 °C at noon in summer, -140 °C on a polar winter night
+made: Basalt covered in rust: iron oxide dust gives it its color
+air: Carbon dioxide 95%, nitrogen 2.8%, argon 2%; less than 1% of Earth's pressure
+visit: Mariner 4 (1965), Viking (1976), and a long line since. Curiosity and Perseverance are driving there now
+about: A cold desert that was once wet, with dry river valleys, lake beds and deltas. It has the tallest volcano known, Olympus Mons, about 22 kilometers high, and a canyon, Valles Marineris, that would reach across the United States.
+know: Sunsets on Mars are blue.
+@Phobos
+kind: Moon of Mars
+temp: -4 °C in sunlight, -112 °C in shadow
+made: Dark, porous, carbon-rich or basaltic rock, and perhaps a third empty space
+by: Asaph Hall, 1877
+visit: Photographed by Mars orbiters. Japan's MMX, launched in 2026, is on its way to bring a piece home
+about: It flies so low that it goes around Mars three times a day, rising in the west and setting in the east. Tides are dragging it down about 2 meters every century.
+know: In roughly 50 million years Phobos will either hit Mars or be torn apart into a ring.
+@Deimos
+kind: Moon of Mars
+temp: -40 °C on average
+made: Dark, dusty rock, much like a carbon-rich asteroid
+by: Asaph Hall, 1877
+visit: Seen close up by the Emirates' Hope orbiter in 2023 and by Hera in 2025
+about: The smaller, smoother, farther moon of Mars. Its craters are half buried in its own dust, and its gravity is so slight that a good bicycle ramp would put you into space.
+@Ceres
+kind: Dwarf planet, in the asteroid belt
+temp: -105 °C on average
+made: Clay, salts and as much as a quarter water ice, by mass
+air: Faint wisps of water vapor
+by: Giuseppe Piazzi, on the first night of 1801
+visit: Dawn (orbited 2015-18)
+about: The largest thing in the asteroid belt, with about a third of the belt's whole mass. The bright spots in Occator crater are salt, left by brine that seeped up from below.
+know: Ceres was called a planet for half a century, then an asteroid, and since 2006 a dwarf planet. It has not changed at all.
+@Vesta
+kind: Asteroid (nearly a planet)
+temp: From -190 °C to about -20 °C
+made: A basalt crust, a rocky mantle and an iron core, just as in a planet
+by: Heinrich Olbers, 1807
+visit: Dawn (orbited 2011-12)
+about: The brightest asteroid, and the only one you can sometimes see without a telescope. Early on it melted and settled into layers. Two enormous impacts at its south pole tore away about 1% of it.
+know: About one in sixteen meteorites that fall on Earth is a chip off Vesta. Museums have them.
+@Pallas
+kind: Asteroid
+temp: About -110 °C on average
+made: Dark rock altered by water, rich in magnesium
+by: Heinrich Olbers, 1802
+visit: Nobody yet
+about: The third most massive asteroid, on a steeply tilted path that carries it far above and below the rest of the belt. It is so battered by collisions that it has been compared to a golf ball.
+@Hygiea
+kind: Asteroid
+temp: About -110 °C on average
+made: Dark, carbon-rich rock
+by: Annibale de Gasparis, 1849
+visit: Nobody yet
+about: The fourth largest body in the belt, and almost perfectly round. It is thought to have been shattered by an impact about two billion years ago and to have pulled itself back together.
+@Juno
+kind: Asteroid
+made: Stony rock with nickel-iron, a bright S-type
+by: Karl Harding, 1804
+about: The third asteroid ever found. For decades it was listed among the planets, and it is one of the likely sources of the ordinary stony meteorites that fall on Earth.
+@Psyche
+kind: Metal-rich asteroid
+temp: About -110 °C on average
+made: A mixture of rock and metal, perhaps 30 to 60% iron and nickel
+by: Annibale de Gasparis, 1852
+visit: NASA's Psyche spacecraft is due in 2029
+about: It may be part of the exposed core of a small world that lost its outer layers, or something stranger. Nobody has seen it as more than a few pixels, so its map here is a guess on a measured shape.
+@Eros
+kind: Near-Earth asteroid
+temp: 100 °C by day, -150 °C at night
+made: Stony silicates, S-type
+by: Gustav Witt, 1898
+visit: NEAR Shoemaker orbited it for a year and landed on it in 2001, the first landing on an asteroid
+about: A 34-kilometer peanut of solid rock. It was the first asteroid found that crosses Mars's path, and measuring its passes gave astronomers an early, accurate figure for the distance to the Sun.
+@Bennu
+kind: Near-Earth asteroid
+temp: From -73 °C to 116 °C
+made: Carbon-rich rubble with clays, salts and organic molecules
+by: The LINEAR survey, 1999
+visit: OSIRIS-REx brought 121.6 grams of it back to Earth in 2023
+about: A spinning-top heap of boulders held together by almost nothing. When the spacecraft touched it, the arm sank half a meter as if into a ball pit.
+know: The samples hold 14 of the 20 amino acids that life on Earth uses, and the salts of a vanished brine.
+@Ryugu
+kind: Near-Earth asteroid
+made: Very dark carbon-rich rubble, with water-bearing clays
+by: The LINEAR survey, 1999
+visit: Hayabusa2 landed small rovers, blasted a crater in it, and brought 5.4 grams home in 2020
+about: A diamond-shaped pile of rubble less than a kilometer wide, blacker than coal, and about half empty space inside.
+@Itokawa
+kind: Near-Earth asteroid
+made: Stony rubble with olivine and pyroxene, S-type
+by: The LINEAR survey, 1998
+visit: Hayabusa brought back about 1,500 grains in 2010, the first asteroid samples ever returned
+about: Two heaps of rubble gently stuck together, about as long as five football fields, with smooth seas of gravel between them.
+@Ida
+kind: Asteroid with a moon
+made: Stony rock, S-type
+by: Johann Palisa, 1884
+visit: Galileo flew past in 1993
+about: Galileo's pictures of Ida held a surprise beside it: a moon 1.4 kilometers across, now called Dactyl. It was the first moon of an asteroid ever seen.
+@Dactyl
+kind: Moon of the asteroid Ida
+made: Stony rock
+by: Ann Harch, in Galileo's pictures, 1994
+about: The first moon found around an asteroid: a small round rock 1.4 kilometers across, with a crater on it a fifth as wide as it is.
+@Gaspra
+kind: Asteroid
+made: Stony rock, S-type
+by: Grigory Neujmin, 1916
+visit: Galileo flew past in 1991, the first close look at any asteroid
+about: An angular chip 18 kilometers long, probably knocked off something larger in the last few hundred million years.
+@Mathilde
+kind: Asteroid
+made: Very dark, carbon-rich and about half empty space
+by: Johann Palisa, 1885
+visit: NEAR Shoemaker flew past in 1997
+about: As black as soot, with craters nearly as wide as the asteroid is thick. Its days last more than 17 of ours.
+@Lutetia
+kind: Asteroid
+made: Dense rock, perhaps with metal inside
+by: Hermann Goldschmidt, from his balcony in Paris, 1852
+visit: Rosetta flew past in 2010
+about: An old, dense survivor, thought to be a nearly unchanged piece of the material that planets were built from.
+@Steins
+kind: Asteroid
+made: Bright, iron-poor rock, E-type
+by: Nikolai Chernykh, 1969
+visit: Rosetta flew past in 2008
+about: Shaped like a cut diamond 5 kilometers wide. Sunlight itself has slowly spun it up until loose rock slid toward its middle.
+@Toutatis
+kind: Near-Earth asteroid
+made: Stony rubble in two lobes
+by: Christian Pollas, 1989
+visit: China's Chang'e 2 passed 3.2 kilometers from it in 2012
+about: A tumbling bowling pin that turns about two axes at once, so that it never has the same sunrise twice.
+@Apophis
+kind: Near-Earth asteroid
+made: Stony rock, S-type
+by: Roy Tucker, David Tholen and Fabrizio Bernardi, 2004
+visit: OSIRIS-APEX will meet it just after its pass in 2029
+about: On Friday, April 13, 2029 it will pass about 32,000 kilometers above the ground, closer than many satellites, and be bright enough to see with the naked eye. It will not hit Earth, then or at any time in the next century.
+know: Set the clock to April 13, 2029, and watch it go by.
+@Didymos
+kind: Near-Earth asteroid with a moon
+made: Stony rubble, S-type
+by: Joe Montani, 1996
+visit: DART (2022) and Hera (there since late 2026)
+about: A fast-spinning heap 730 meters wide with a small moon, Dimorphos. It never threatened Earth. It was chosen to find out whether we could move an asteroid if we ever had to.
+@Dimorphos
+kind: Moon of the asteroid Didymos
+made: Loose boulders and gravel
+by: Petr Pravec and colleagues, 2003
+visit: Struck by DART on September 26, 2022; now being studied by Hera
+about: The first thing in the sky whose path was changed by people on purpose. A spacecraft hit it at 6 kilometers a second and shortened its trip around Didymos by about half an hour.
+@Dinkinesh
+kind: Asteroid with a moon
+made: Stony rock, S-type
+visit: Lucy flew past in 2023
+about: Lucy expected one small asteroid and found three: Dinkinesh, and a moon, Selam, that is itself two bodies touching.
+@Donaldjohanson
+kind: Asteroid
+made: Dark, carbon-rich rock
+visit: Lucy flew past in April 2025
+about: A slowly turning bowling pin 8 kilometers long, named for the man who found the fossil called Lucy. It is a fragment of a collision about 150 million years ago.
+@Kleopatra
+kind: Asteroid with two moons
+made: Metal and rock, loosely packed
+by: Johann Palisa, 1880
+about: A dog bone about 270 kilometers long, spinning so fast that it is almost flinging pieces of itself away. Its two moons may be some that got loose.
+@Arrokoth
+kind: Kuiper Belt object
+temp: About -230 °C
+made: Ices of methanol and water with dark red organic material
+by: Marc Buie, using the Hubble telescope, 2014
+visit: New Horizons, on New Year's Day 2019
+about: The farthest world ever visited: two flattened lobes that drifted together so gently, four billion years ago, that neither was damaged. It has hardly been touched since the solar system was made.
+@Jupiter
+kind: Gas giant
+temp: -145 °C at the cloud tops; perhaps 20,000 °C at the center
+made: Hydrogen 90%, helium 10%, over a sea of liquid metallic hydrogen and a fuzzy core of rock and ice
+air: Hydrogen and helium with clouds of ammonia, ammonium hydrosulfide and water
+visit: Pioneer 10 and 11, Voyager 1 and 2, Galileo (orbited 1995-2003); Juno is orbiting now. JUICE and Europa Clipper are on the way
+about: More than twice as massive as all the other planets together, and spinning once in under ten hours. The Great Red Spot is a storm wider than Earth, watched for well over 150 years, and shrinking.
+know: Its magnetic field is so large that if you could see it from Earth, it would look bigger than the full Moon.
+@Io
+kind: Moon of Jupiter
+temp: -130 °C on average; lava over 1,200 °C
+made: Silicate rock with a molten iron core, painted with sulfur and sulfur dioxide frost
+air: A thin, patchy breath of sulfur dioxide
+by: Galileo Galilei, 1610
+visit: Voyager 1 and 2, Galileo, and Juno, which passed 1,500 kilometers away in 2023 and 2024
+about: The most volcanic place in the solar system. Jupiter and the neighboring moons squeeze and stretch it like a rubber ball, and the heat comes out of more than 400 volcanoes, some throwing plumes 400 kilometers high.
+know: It has no impact craters at all. The volcanoes bury them.
+@Europa
+kind: Moon of Jupiter
+temp: -160 °C at the equator, -220 °C at the poles
+made: A shell of water ice over a salty ocean, over rock and an iron core
+air: A trace of oxygen
+by: Galileo Galilei, 1610
+visit: Voyager 1 and 2, Galileo, Juno. Europa Clipper arrives in 2030
+about: The smoothest world we know. Beneath its cracked ice there is almost certainly an ocean 60 to 150 kilometers deep, with about twice as much water as all of Earth's seas. It is one of the best places to look for life.
+@Ganymede
+kind: Moon of Jupiter
+temp: -160 °C on average
+made: About half water ice, half rock, with an iron core and a buried ocean
+air: A trace of oxygen
+by: Galileo Galilei, 1610
+visit: Voyager 1 and 2, Galileo, Juno. JUICE will go into orbit around it in 2034
+about: The largest moon in the solar system, bigger than the planet Mercury, and the only moon known to make its own magnetic field. It has auroras.
+@Callisto
+kind: Moon of Jupiter
+temp: -139 °C on average
+made: Ice and rock, mixed together and never fully separated
+air: A trace of carbon dioxide and oxygen
+by: Galileo Galilei, 1610
+visit: Voyager 1 and 2, Galileo
+about: The most heavily cratered surface known. Almost nothing has happened here for four billion years except impacts, one of which left Valhalla, a bullseye 3,800 kilometers across.
+@Amalthea
+kind: Inner moon of Jupiter
+temp: About -150 °C
+made: Water ice and rubble, very loosely packed
+by: Edward Barnard, 1892
+visit: Voyager 1 and 2, Galileo
+about: The reddest thing in the solar system, probably dusted with sulfur from Io. It was the last moon ever found by looking through a telescope with the human eye.
+@Saturn
+kind: Gas giant with rings
+temp: -178 °C at the cloud tops
+made: Hydrogen 96%, helium 3%, over metallic hydrogen and a wide, blurred core of rock and ice
+air: Hydrogen and helium with ammonia ice clouds; winds of 1,800 kilometers an hour
+visit: Pioneer 11, Voyager 1 and 2, Cassini (orbited 2004-17)
+about: The rings are 280,000 kilometers across and in most places only about ten meters thick: billions of pieces of nearly pure water ice, from dust grains to house-sized lumps. At the north pole the jet stream runs in a perfect hexagon.
+know: Saturn is less dense than water. The rings may be younger than the dinosaurs were, and they are slowly raining down.
+@Titan
+kind: Moon of Saturn
+temp: -179 °C
+made: Water ice and rock, with an ocean of water deep below
+air: Nitrogen 95%, methane 5%; one and a half times Earth's pressure
+by: Christiaan Huygens, 1655
+visit: Voyager 1, Cassini, and the Huygens lander (January 14, 2005). NASA's Dragonfly helicopter is due to launch in 2028
+about: The only moon with a thick atmosphere, and the only other place with rain, rivers, lakes and seas on its surface. The rain is liquid methane. The sand is something like tar.
+know: The air is so thick and the gravity so weak that a person with strapped-on wings could fly.
+@Enceladus
+kind: Moon of Saturn
+temp: -198 °C; up to about -90 °C along the southern cracks
+made: Clean water ice over a salty ocean and a rocky core
+air: Water vapor from its jets
+by: William Herschel, 1789
+visit: Voyager 1 and 2, Cassini
+about: The whitest world there is. More than a hundred jets of ocean water spray out of four long cracks at its south pole and freeze into snow, and some of it makes Saturn's E ring. Cassini flew through the spray and tasted salt, silica, organic molecules and phosphorus.
+@Mimas
+kind: Moon of Saturn
+temp: -209 °C
+made: Almost entirely water ice
+by: William Herschel, 1789
+visit: Voyager 1 and 2, Cassini
+about: Herschel, its enormous crater, is a third as wide as the moon itself. Whatever made it nearly broke Mimas apart. A wobble in its orbit suggests a young ocean hidden under that old, dead-looking ice.
+@Tethys
+kind: Moon of Saturn
+temp: -187 °C
+made: Nearly pure water ice
+by: Giovanni Cassini, 1684
+visit: Voyager 1 and 2, Cassini
+about: Ice bright as snow, split by Ithaca Chasma, a trench that runs most of the way from pole to pole, and dented by a crater 445 kilometers wide.
+@Dione
+kind: Moon of Saturn
+temp: -186 °C
+made: Water ice around a rocky core
+air: A trace of oxygen
+by: Giovanni Cassini, 1684
+visit: Voyager 1 and 2, Cassini
+about: The bright wisps across its trailing side turned out to be cliffs of ice, some of them hundreds of meters high. It too may hide an ocean.
+@Rhea
+kind: Moon of Saturn
+temp: -174 °C in sunlight, -220 °C in shade
+made: Three parts water ice to one part rock
+air: The barest trace of oxygen and carbon dioxide
+by: Giovanni Cassini, 1672
+visit: Voyager 1 and 2, Cassini
+about: Saturn's second largest moon: a dirty snowball 1,500 kilometers wide, frozen through, and covered with craters.
+@Iapetus
+kind: Moon of Saturn
+temp: -143 °C on its dark side, -173 °C on its bright side
+made: Mostly water ice, with a thin coat of dark dust on one half
+by: Giovanni Cassini, 1671
+visit: Voyager 1 and 2, Cassini
+about: One half is as dark as asphalt and the other as bright as snow. A ridge up to 20 kilometers high runs along its equator, and makes it look like a walnut.
+know: Cassini could only ever see it on one side of Saturn, and rightly guessed the reason in 1705.
+@Hyperion
+kind: Moon of Saturn
+temp: -180 °C
+made: Water ice, and more than 40% empty space
+by: William Bond, George Bond and William Lassell, 1848
+visit: Voyager 2, Cassini
+about: A giant sponge. It tumbles chaotically, so nobody can predict which way it will be facing a few months from now, and neither can this game.
+@Phoebe
+kind: Outer moon of Saturn
+temp: -198 °C
+made: Ice and rock under a dark coat
+by: William Pickering, 1899
+visit: Cassini, on its way in, June 2004
+about: It goes around Saturn backward, and was probably captured from the outer solar system. Dust knocked off it paints the dark side of Iapetus.
+@Pan
+kind: Shepherd moon in Saturn's rings
+made: Porous water ice
+by: Mark Showalter, in old Voyager pictures, 1990
+visit: Cassini
+about: It sweeps clean the Encke Gap in Saturn's rings, and the ring dust it has collected around its middle gives it the shape of a ravioli.
+@Daphnis
+kind: Shepherd moon in Saturn's rings
+made: Porous water ice
+by: The Cassini team, 2005
+visit: Cassini
+about: Only 8 kilometers wide, it raises waves more than a kilometer high in the edges of the ring as it goes by.
+@Atlas
+kind: Shepherd moon of Saturn
+made: Porous water ice
+by: Richard Terrile, 1980
+visit: Voyager, Cassini
+about: A flying saucer at the edge of the A ring: a small core with a wide, smooth skirt of ring dust.
+@Prometheus
+kind: Shepherd moon of Saturn
+made: Porous water ice
+by: Stewart Collins and the Voyager team, 1980
+visit: Voyager, Cassini
+about: It dips into the inner edge of the F ring at each pass, steals a little of it, and leaves a dark streamer behind.
+@Pandora
+kind: Moon of Saturn
+made: Porous water ice
+by: Stewart Collins and the Voyager team, 1980
+visit: Voyager, Cassini
+about: It circles just outside the F ring, with two 30-kilometer craters full of its own dust.
+@Janus
+kind: Moon of Saturn
+made: Porous water ice
+by: Audouin Dollfus, 1966
+visit: Voyager, Cassini
+about: It shares its orbit with Epimetheus. Every four years the inner one catches up, they pull on each other, and they trade places without ever touching.
+@Epimetheus
+kind: Moon of Saturn
+made: Porous water ice
+by: Richard Walker, 1966
+visit: Voyager, Cassini
+about: The smaller partner in the only orbit-swapping pair we know. The two paths are only about 50 kilometers apart, less than either moon is wide.
+@Uranus
+kind: Ice giant
+temp: -197 °C at the cloud tops; as low as -224 °C
+made: A hot, dense fluid of water, ammonia and methane under hydrogen and helium
+air: Hydrogen 83%, helium 15%, methane 2%, which takes the red out of sunlight
+by: William Herschel, 1781
+visit: Voyager 2, January 1986. Nobody since
+about: It lies on its side, probably knocked over long ago, so each pole has 42 years of sunlight and then 42 of dark. It has the coldest air of any planet, 13 thin rings, and clouds that smell of rotten eggs.
+know: It was the first planet ever discovered. The others had always been there to see.
+@Miranda
+kind: Moon of Uranus
+temp: -187 °C on average
+made: Water ice and rock
+by: Gerard Kuiper, 1948
+visit: Voyager 2
+about: It looks as if it had been taken apart and put back together in a hurry. Verona Rupes, a cliff perhaps 20 kilometers high, may be the tallest anywhere: a dropped stone would take over ten minutes to reach the bottom.
+@Ariel
+kind: Moon of Uranus
+temp: -213 °C on average
+made: Half water ice, half rock, with carbon dioxide frost
+by: William Lassell, 1851
+visit: Voyager 2
+about: The brightest of the moons of Uranus and the youngest looking, crossed by wide canyons with floors that were once flooded, perhaps by slush.
+@Umbriel
+kind: Moon of Uranus
+temp: -198 °C on average
+made: Water ice and rock under a dark coat
+by: William Lassell, 1851
+visit: Voyager 2
+about: The darkest of the big five, with one bright ring near its equator, in the crater Wunda, that nobody has explained for certain.
+@Titania
+kind: Moon of Uranus
+temp: -203 °C on average
+made: Half water ice, half rock
+by: William Herschel, 1787
+visit: Voyager 2
+about: The largest moon of Uranus, cut by faults, one of them about 1,500 kilometers long. Like its neighbors it is named from Shakespeare: she is the queen of the fairies.
+@Oberon
+kind: Moon of Uranus
+temp: -203 °C on average
+made: Half water ice, half rock
+by: William Herschel, 1787
+visit: Voyager 2
+about: Old, reddish and cratered, with a mountain about 11 kilometers high that Voyager 2 happened to catch on its edge.
+@Puck
+kind: Moon of Uranus
+made: Dark ice and rock
+by: Voyager 2, 1985
+visit: Voyager 2
+about: The largest of the inner moons, and the only one Voyager 2 had time to photograph properly.
+@Neptune
+kind: Ice giant
+temp: -201 °C at the cloud tops
+made: A hot, dense fluid of water, ammonia and methane under hydrogen and helium
+air: Hydrogen 80%, helium 19%, methane 1.5%
+by: Johann Galle, 1846, where Urbain Le Verrier's arithmetic told him to look
+visit: Voyager 2, August 1989. Nobody since
+about: The farthest planet, and the windiest, with gusts of over 2,000 kilometers an hour. It has finished just one trip around the Sun since it was found.
+know: Its real color is a pale greenish blue, much like Uranus. The deep blue pictures were made with the contrast turned up.
+@Triton
+kind: Moon of Neptune
+temp: -235 °C
+made: Nitrogen, water and carbon dioxide ice over rock
+air: Very thin nitrogen
+by: William Lassell, 17 days after Neptune, 1846
+visit: Voyager 2
+about: The only large moon that goes around backward, so it was surely captured: it was probably once a world like Pluto. Voyager saw geysers of nitrogen and dust 8 kilometers high.
+know: It is spiraling inward. In about 3.6 billion years it will be torn into rings.
+@Proteus
+kind: Moon of Neptune
+made: Dark ice and rock
+by: Voyager 2, 1989
+visit: Voyager 2
+about: About as large as a world can be and still be lumpy. Any bigger, and its own gravity would have made it round.
+@Nereid
+kind: Moon of Neptune
+made: Water ice and rock
+by: Gerard Kuiper, 1949
+about: It has one of the most stretched-out orbits of any moon: seven times farther from Neptune at one end than at the other.
+@Pluto
+kind: Dwarf planet
+temp: -229 °C on average
+made: Nitrogen, methane and carbon monoxide ice over a crust of water ice and a rocky core
+air: Thin blue haze of nitrogen, methane and carbon monoxide
+by: Clyde Tombaugh, 1930
+visit: New Horizons, July 14, 2015
+about: Its bright heart is a glacier of nitrogen ice as wide as Texas, slowly churning beside mountains of water ice. It is smaller than our Moon and far more alive than anyone expected.
+know: An eleven-year-old girl named Venetia Burney suggested the name. Pluto has not yet been once around the Sun since then.
+@Charon
+kind: Moon of Pluto
+temp: -220 °C
+made: Water ice and rock, with ammonia, and a red cap at its north pole
+by: James Christy, 1978
+visit: New Horizons, 2015
+about: Half as wide as Pluto. The two always face each other, and both of them circle a point in the empty space between. Gas that leaks from Pluto freezes on Charon's pole and turns red.
+@Nix
+kind: Small moon of Pluto
+made: Clean water ice
+by: Hal Weaver's team with the Hubble telescope, 2005
+visit: New Horizons, 2015
+about: A tumbling lump of bright ice about 50 kilometers long with one reddish crater.
+@Hydra
+kind: Small moon of Pluto
+made: Clean water ice
+by: Hal Weaver's team with the Hubble telescope, 2005
+visit: New Horizons, 2015
+about: The outermost moon of Pluto spins once every ten hours, though it takes 38 days to go around.
+@Eris
+kind: Dwarf planet
+temp: About -243 °C when farthest from the Sun
+made: Rock and water ice, covered in bright methane frost
+by: Mike Brown, Chad Trujillo and David Rabinowitz, 2005
+about: A little smaller than Pluto and a quarter heavier. Finding it is what made astronomers decide what a planet is, and Pluto lost the argument. It is named for the goddess of strife.
+@Haumea
+kind: Dwarf planet with a ring
+temp: About -240 °C
+made: Rock under a thin skin of crystal-clear water ice
+by: Announced in 2005; two teams claimed it
+about: It spins once in under four hours, so fast that it has been pulled into the shape of an egg. It has two moons and a ring.
+@Makemake
+kind: Dwarf planet
+temp: About -240 °C
+made: Methane, ethane and nitrogen ice, reddish brown
+by: Mike Brown, Chad Trujillo and David Rabinowitz, 2005
+about: Bright, red and frosty, and named for the maker of people on Rapa Nui, because it was found just after Easter.
+@Sedna
+kind: Distant dwarf planet candidate
+temp: About -240 °C or colder
+made: Water, methane and nitrogen ices under deep red organic tar
+by: Mike Brown, Chad Trujillo and David Rabinowitz, 2003
+about: One trip around the Sun takes it about 11,000 years. It comes nearest in 2076, still 76 times farther out than Earth, and at the other end of its path it is near a thousand.
+@Quaoar
+kind: Dwarf planet candidate with rings
+temp: About -230 °C
+made: Rock and water ice
+by: Chad Trujillo and Mike Brown, 2002
+about: It has at least two rings in a place where, by the old rules, a ring should have gathered into a moon. Nobody is sure why they have not.
+@Orcus
+kind: Dwarf planet candidate
+temp: About -229 °C
+made: Water ice and rock, with a little ammonia
+by: Mike Brown, Chad Trujillo and David Rabinowitz, 2004
+about: Sometimes called the anti-Pluto: it has almost the same orbit, always on the other side, and a large moon of its own, Vanth.
+@Gonggong
+kind: Dwarf planet candidate
+temp: About -240 °C
+made: Water and methane ice, very red
+by: Megan Schwamb, Mike Brown and David Rabinowitz, 2007
+about: A slow, red world with a moon. People voted for its name on the internet: a Chinese water god with a snake's tail and a bad temper.
+@Chiron
+kind: Centaur: part asteroid, part comet
+made: Dark ice and rock
+by: Charles Kowal, 1977
+about: The first centaur ever found, wandering between Saturn and Uranus. Now and then it puts out a tail like a comet, and it seems to have rings.
+@Chariklo
+kind: Centaur with rings
+made: Ice, rock and dark organic material
+by: The Spacewatch survey, 1997
+about: The largest centaur, and in 2013 the first thing that was not a planet found to have rings: two narrow, dense ones.
+@Halley
+kind: Comet
+temp: From -230 °C to about 80 °C near the Sun
+made: Water, carbon monoxide and carbon dioxide ice with dark dust
+by: Known since at least 240 BC. Edmond Halley worked out in 1705 that it comes back
+visit: Giotto, Vega 1 and 2 and others, 1986
+about: It comes back about every 76 years. It passed the far end of its path in December 2023, and is now falling toward the Sun again.
+know: Its next visit is in July 2061. Mark Twain was born when it came in 1835, and died when it came in 1910, as he had said he would.
+@Churyumov-Gerasimenko
+kind: Comet
+temp: From -180 °C to about 80 °C in full sun
+made: Dust and ice, about four-fifths empty space, with organic molecules
+by: Klim Churyumov and Svetlana Gerasimenko, 1969
+visit: Rosetta orbited it from 2014 to 2016 and landed Philae on it
+about: Two old comets stuck together, shaped a little like a rubber duck. Rosetta rode along with it around the Sun and at the end was set down on its surface.
+know: It smells, the scientists worked out, of rotten eggs, horse urine and bitter almonds.
+@Encke
+kind: Comet
+made: Dark dust and ice
+by: Pierre Méchain, 1786. Johann Encke worked out its path in 1819
+about: It comes around every 3.3 years, more often than any other bright comet. Dust it has dropped gives us the Taurid shooting stars each autumn.
+@Hale-Bopp
+kind: Great comet of 1997
+made: Water ice, carbon monoxide and dust
+by: Alan Hale and Thomas Bopp, on the same night in 1995
+about: You could see it without a telescope for a year and a half. Its heart is enormous for a comet, perhaps 60 kilometers wide. It will be back in about the year 4385.
+@Tempel 1
+kind: Comet
+made: Fine dust, water ice, clays and carbonates
+by: Wilhelm Tempel, 1867
+visit: Deep Impact shot a copper slug into it on July 4, 2005; Stardust came back to look at the crater in 2011
+about: The first comet we ever dug into. What came out was finer than talcum powder.
+@Wild 2
+kind: Comet
+made: Ice, and dust that was once white hot
+by: Paul Wild, 1978
+visit: Stardust brought some of its dust home in 2006
+about: Its dust turned out to have been forged near the Sun and then carried to the edge of the solar system, before the comet was made of it.
+@Hartley 2
+kind: Comet
+made: Water ice and dry ice
+by: Malcolm Hartley, 1986
+visit: Deep Impact's EPOXI flight, 2010
+about: A small, very busy comet that throws out snowballs as big as basketballs, pushed by jets of carbon dioxide.
+@Borrelly
+kind: Comet
+made: Very dark dust and ice
+by: Alphonse Borrelly, 1904
+visit: Deep Space 1, 2001
+about: A black bowling pin 8 kilometers long, one of the darkest things in the solar system.
+@Shoemaker-Levy
+kind: Comet
+about: One of the finds of Carolyn and Eugene Shoemaker and David Levy.
+@'Oumuamua
+kind: Visitor from another star
+made: Unknown: perhaps rock, perhaps ice
+by: Robert Weryk, 2017
+about: The first thing ever seen to come from outside the solar system. It was long or very flat, tumbling, and sped up slightly as it left, with no tail to explain why. It is not coming back.
+@Borisov
+kind: Comet from another star
+made: Ice, with an unusual amount of carbon monoxide
+by: Gennadiy Borisov, with a telescope he built himself, 2019
+about: The second visitor from another star, and the first that was plainly a comet. It broke up a little as it passed the Sun, and went on its way.
+@ATLAS
+kind: Comet from another star
+made: Ice and dust, very rich in carbon dioxide
+by: The ATLAS survey in Chile, July 1, 2025
+about: The third known visitor from another star, and the fastest. It passed nearest the Sun in October 2025 and went by Jupiter in March 2026. It may be older than the Sun.
+@Patroclus
+kind: Trojan asteroid, a matched pair
+made: Dark ice and rock
+by: August Kopff, 1906
+visit: Lucy is due in 2033
+about: Two nearly equal bodies, Patroclus and Menoetius, circling each other as they follow Jupiter around the Sun.
+@Eurybates
+kind: Trojan asteroid
+made: Dark, carbon-rich rock and ice
+visit: Lucy is due in August 2027
+about: It shares Jupiter's orbit, sixty degrees ahead. It has a small moon, Queta, and will be the first Trojan anyone has seen close up.
+@Kamo'oalewa
+kind: Quasi-moon of Earth
+made: Silicate rock, perhaps blasted from the Moon
+by: The Pan-STARRS survey, 2016
+visit: China's Tianwen-2, there since the summer of 2026. It hopes to bring some of it home in late 2027
+about: A rock only about 20 meters across. It goes around the Sun in step with Earth, so it always seems to be circling us, though it never quite does.
+@Voyager 1
+kind: Spacecraft, launched September 5, 1977
+span: 13
+made: Aluminum, with a 3.7-meter dish. It runs on the warmth of plutonium
+about: The farthest thing people have ever made. It passed Jupiter in 1979 and Saturn in 1980, and left the Sun's bubble for interstellar space in 2012. In November 2026 it was one light-day away: a radio message takes 24 hours to reach it.
+know: It carries a golden record with greetings in 55 languages, the sound of a kiss, Bach, and Chuck Berry.
+@Voyager 2
+kind: Spacecraft, launched August 20, 1977
+span: 13
+made: Aluminum, with a 3.7-meter dish. It runs on the warmth of plutonium
+about: The only spacecraft that has been to Uranus and Neptune. It visited all four giant planets on one tank of gas and a lucky lineup that comes once in 176 years, and entered interstellar space in 2018.
+@Pioneer 10
+kind: Spacecraft, launched March 3, 1972
+span: 6.5
+made: Aluminum honeycomb, with a 2.7-meter dish
+about: The first through the asteroid belt and the first to Jupiter. Its last whisper was heard in January 2003. It is coasting toward the star Aldebaran, and will be there in two million years.
+know: It carries a gold plaque with a drawing of a man, a woman, and where to find us.
+@Pioneer 11
+kind: Spacecraft, launched April 6, 1973
+span: 6.5
+made: Aluminum honeycomb, with a 2.7-meter dish
+about: The first to visit Saturn, in 1979. It has been silent since 1995 and is still going.
+@New Horizons
+kind: Spacecraft, launched January 19, 2006
+span: 2.7
+made: Aluminum, about the size of a grand piano
+about: The first visitor to Pluto, in 2015, after nine and a half years of flying, and to Arrokoth in 2019. It carries some of the ashes of Clyde Tombaugh, who found Pluto.
+@Parker Solar Probe
+kind: Spacecraft, launched August 12, 2018
+span: 3
+temp: Its shield reaches about 1,000 °C; behind it, it is room temperature
+made: An 11-centimeter carbon shield, with titanium and water-cooled solar panels in its shade
+about: The fastest thing ever made. On Christmas Eve 2024 it passed 6.1 million kilometers above the Sun's surface at 692,000 kilometers an hour. At that speed you could cross the United States in about 25 seconds.
+@Solar Orbiter
+kind: Spacecraft (Europe and NASA), launched February 10, 2020
+span: 18
+about: It has taken the closest pictures ever made of the Sun, and in 2025 gave us our first look at the Sun's south pole.
+@Lucy
+kind: Spacecraft, launched October 16, 2021
+span: 15.8
+about: It is on a twelve-year tour of the Trojan asteroids that share Jupiter's orbit. It has already looked at Dinkinesh and Donaldjohanson along the way, and reaches Eurybates in August 2027.
+@Psyche (spacecraft)
+kind: Spacecraft, launched October 13, 2023
+span: 24.8
+about: It rides a faint blue glow of xenon ions toward the metal asteroid Psyche, and is due there in 2029.
+@Europa Clipper
+kind: Spacecraft, launched October 14, 2024
+span: 30.5
+about: The largest craft NASA has ever sent to a planet: with its solar wings out it is longer than a basketball court. From 2030 it will fly past Europa dozens of times to learn whether something could live in the ocean there.
+@JUICE
+kind: Spacecraft (Europe), launched April 14, 2023
+span: 27
+about: The Jupiter Icy Moons Explorer. It arrives in 2031, will study Europa, Ganymede and Callisto, and in 2034 should become the first craft to orbit a moon other than our own.
+@Hera
+kind: Spacecraft (Europe), launched October 7, 2024
+span: 11.5
+about: It has gone to see what DART did. It reached the asteroid Didymos in late 2026 and is studying the crater on its moon, Dimorphos.
+@BepiColombo
+kind: Spacecraft (Europe and Japan), launched October 20, 2018
+span: 7.5
+temp: Its sunward side bakes at over 350 °C
+about: Two orbiters that traveled together for eight years and went past planets nine times to slow down. They entered orbit around Mercury on November 21, 2026 and separated in December.
+@STEREO-A
+kind: Spacecraft, launched October 26, 2006
+span: 6.5
+about: It circles the Sun a little ahead of Earth, so that together they can see a solar storm from two sides.
+@Hayabusa2
+kind: Spacecraft (Japan), launched December 3, 2014
+span: 6
+about: It brought pieces of the asteroid Ryugu home in 2020 and simply kept going. It is on its way to a tiny, fast-spinning asteroid, 1998 KY26, in 2031.
+@OSIRIS-APEX
+kind: Spacecraft, launched September 8, 2016
+span: 6.2
+about: Under the name OSIRIS-REx it brought home a piece of Bennu. With a new name it is now on its way to meet Apophis in 2029.
+@Tesla Roadster
+kind: A car, launched February 6, 2018
+span: 3.9
+made: A cherry red electric sports car with a mannequin in a spacesuit at the wheel
+about: It was the test cargo for the first Falcon Heavy rocket. It goes around the Sun about every 18 months, out past Mars and back.
+know: The sign on the dashboard says DON'T PANIC.
+@MMX
+kind: Spacecraft (Japan), launched in 2026
+span: 10
+about: The Martian Moons eXploration mission is going to land on Phobos and bring a piece of it back to Earth in the early 2030s.
+@ESCAPADE Blue
+kind: Spacecraft, launched November 13, 2025
+span: 4.9
+about: One of two small twins built to find out how the solar wind strips away the air of Mars.
+@ESCAPADE Gold
+kind: Spacecraft, launched November 13, 2025
+span: 4.9
+about: One of two small twins built to find out how the solar wind strips away the air of Mars.
+@James Webb
+kind: Space telescope, launched December 25, 2021
+span: 21
+temp: 85 °C on the sunny side of its shield, -233 °C on the dark side
+made: 18 gold-plated beryllium mirrors, 6.5 meters across, behind a sunshield as big as a tennis court
+about: The largest telescope ever put into space. It sees heat rather than light, from a quiet place 1.5 million kilometers behind Earth, and has seen galaxies as they were within 300 million years of the beginning.
+@SOHO
+kind: Solar observatory (Europe and NASA), launched December 2, 1995
+span: 9.5
+about: It has stared at the Sun for more than thirty years from a point 1.5 million kilometers sunward of us. People looking through its pictures have found over 5,000 comets.
+@Gaia
+kind: Star mapper (Europe), launched December 19, 2013
+span: 10
+about: It measured the places and motions of nearly two billion stars, the best map there is of the Milky Way. It was switched off and sent into retirement around the Sun in March 2025.
+@Euclid
+kind: Space telescope (Europe), launched July 1, 2023
+span: 4.5
+about: It is mapping billions of galaxies across a third of the sky to learn what dark matter and dark energy are doing.
+@Roman
+kind: Space telescope, launched in 2026
+span: 12
+about: The Nancy Grace Roman Space Telescope sees as sharply as Hubble, but a hundred times more sky at once. It is named for the woman who got Hubble built.
+@ACE
+kind: Solar wind monitor, launched August 25, 1997
+span: 8.3
+about: It tastes the solar wind an hour before it gets to us, and gives warning of storms.
+@Wind
+kind: Solar wind monitor, launched November 1, 1994
+span: 2.8
+about: Another faithful old guard at the gate between the Sun and Earth. It has enough fuel to last until about 2070.
+@DSCOVR
+kind: Earth and Sun observatory, launched February 11, 2015
+span: 5
+about: From 1.5 million kilometers away it has photographed the whole sunlit face of Earth several times a day.
+@Aditya-L1
+kind: Solar observatory (India), launched September 2, 2023
+span: 9
+about: India's first mission to study the Sun.
+@IMAP
+kind: Spacecraft, launched September 24, 2025
+span: 2.4
+about: It maps the edge of the Sun's great bubble, the heliosphere, where the solar wind meets the wind from the stars.
+@Carruthers
+kind: Spacecraft, launched September 24, 2025
+span: 3
+about: The Carruthers Geocorona Observatory studies the faint outermost glow of Earth's air. It is named for George Carruthers, who built the camera that first saw it from the Moon.
+@SWFO-L1
+kind: Solar storm watcher, launched September 24, 2025
+span: 5
+about: It keeps constant watch on the Sun for the people who forecast space weather.
+@Spektr-RG
+kind: X-ray telescope (Russia and Germany), launched July 13, 2019
+span: 12
+about: It has made the deepest map so far of the whole sky in X-rays.
+@Kepler
+kind: Retired space telescope, launched March 7, 2009
+span: 4.7
+about: It watched stars for tiny dips in their light and found more than 2,600 planets around them. Out of fuel since 2018, it follows Earth around the Sun, asleep.
+@Spitzer
+kind: Retired space telescope, launched August 25, 2003
+span: 4.5
+about: It saw the warm glow of dust and planets for sixteen years, and helped find the seven worlds of TRAPPIST-1. It was switched off in January 2020.
+@Ulysses
+kind: Retired spacecraft, launched October 6, 1990
+span: 5.5
+about: The first to fly over the poles of the Sun, after Jupiter's gravity threw it out of the plane of the planets.
+@Cassini
+kind: Spacecraft that explored Saturn, 1997-2017
+span: 6.8
+about: It spent thirteen years at Saturn, landed Huygens on Titan and found the ocean of Enceladus. When its fuel ran low it was steered into Saturn, so that it could never fall on a moon that might be alive. Turn the clock back to see it.
+@Galileo
+kind: Spacecraft that explored Jupiter, 1989-2003
+span: 11
+about: The first to orbit Jupiter, though its main antenna never opened. It found the signs of Europa's ocean, and was sent into Jupiter to protect it. Turn the clock back to see it.
+@Dawn
+kind: Spacecraft that explored Vesta and Ceres, 2007-2018
+span: 19.7
+about: The first craft to orbit two different worlds. It is out of fuel, and still in orbit around Ceres.
+@Rosetta
+kind: Spacecraft that explored a comet, 2004-2016
+span: 32
+about: It chased comet 67P for ten years, orbited it, and landed on it. Turn the clock back to see it.
+@MESSENGER
+kind: Spacecraft that explored Mercury, 2004-2015
+span: 6
+about: The first to orbit Mercury. It mapped the whole planet, found ice at the poles, and made a new crater when it ran out of fuel. Turn the clock back to see it.
+@Mars Reconnaissance Orbiter
+kind: Mars orbiter, launched August 12, 2005
+span: 13.6
+about: Its camera can see things the size of a dinner table from orbit. It has sent home more data than all other missions beyond the Moon put together.
+@MAVEN
+kind: Mars orbiter, launched November 18, 2013. Its mission ended in 2026
+span: 11.4
+about: It showed that the Sun stripped away most of the air Mars once had. It went silent in December 2025, and is still up there.
+@Mars Odyssey
+kind: Mars orbiter, launched April 7, 2001. Its mission ended in December 2026
+span: 5.7
+about: It worked at Mars for 25 years, longer than any other craft, and found the buried ice near the poles. NASA said goodbye to it on December 7, 2026.
+@Mars Express
+kind: Mars orbiter (Europe), launched June 2, 2003
+span: 12
+about: Europe's first visit to another planet. Its radar found signs of water beneath the southern ice.
+@ExoMars Trace Gas Orbiter
+kind: Mars orbiter (Europe and Russia), launched March 14, 2016
+span: 17.5
+about: It sniffs the air of Mars for rare gases such as methane, and passes on messages from the rovers.
+@Hope
+kind: Mars orbiter (United Arab Emirates), launched July 19, 2020
+span: 7.9
+about: The first interplanetary mission of any Arab nation. From a high orbit it watches the weather on the whole planet.
+@Juno (spacecraft)
+kind: Jupiter orbiter, launched August 5, 2011
+span: 20
+made: An electronics vault of titanium a centimeter thick, against the radiation
+about: It has gone around Jupiter's poles since 2016 on nothing but sunlight. It found storms packed in patterns at the poles, and a core that is fuzzy rather than solid.
+know: Three Lego figures ride along: Jupiter, Juno, and Galileo with his telescope.
+@Lunar Reconnaissance Orbiter
+kind: Moon orbiter, launched June 18, 2009
+span: 6.6
+about: It has mapped the Moon better than most of Earth's seafloor has been mapped. Its pictures show the Apollo landing sites, with the astronauts' footpaths.
+@Chandrayaan-2
+kind: Moon orbiter (India), launched July 22, 2019
+span: 10
+about: Its lander crashed, but the orbiter has one of the sharpest cameras ever sent to the Moon.
+@Danuri
+kind: Moon orbiter (South Korea), launched August 4, 2022
+span: 6.3
+about: South Korea's first journey beyond Earth orbit. Its name puts together the words for moon and enjoy.
+@CAPSTONE
+kind: Moon orbiter, launched June 28, 2022
+span: 0.8
+about: A satellite the size of a microwave oven that tried out the long, looping orbit planned for a station near the Moon.
+@ARTEMIS-P1
+kind: Moon orbiter, launched February 17, 2007
+span: 40
+about: One of a pair built to study auroras, which used their last fuel to move to the Moon and study the solar wind there instead.
+@ARTEMIS-P2
+kind: Moon orbiter, launched February 17, 2007
+span: 40
+about: One of a pair built to study auroras, which used their last fuel to move to the Moon and study the solar wind there instead.
+@Chandra
+kind: X-ray telescope, launched July 23, 1999
+span: 19.5
+about: It sees the hottest things there are: exploded stars, and matter falling into black holes. Its path takes it a third of the way to the Moon.
+@TESS
+kind: Space telescope, launched April 18, 2018
+span: 3.7
+about: It searches the nearest and brightest stars for planets, from an orbit timed exactly to the Moon.
+@ISS
+kind: Space station, lived in since November 2, 2000
+span: 109
+temp: Outside, 120 °C in sunlight and -160 °C in shadow; inside, 22 °C
+made: Aluminum, Kevlar and glass: 16 pressurized modules and about 420 tons
+about: The largest thing people have ever built in space, about as big as a football field. It goes around Earth every 93 minutes, so the crew see 16 sunrises a day. People from more than 20 countries have lived aboard.
+know: On a clear evening you can see it from your own yard. It looks like a very bright star in a hurry.
+@Tiangong
+kind: Space station (China), lived in since June 2021
+span: 55
+made: Three modules in a T, about 100 tons with its visiting ships
+about: Its name means Heavenly Palace. Three people at a time live aboard for about six months.
+@Hubble
+kind: Space telescope, launched April 24, 1990
+span: 13.2
+made: A 2.4-meter mirror in an aluminum tube the size of a school bus
+about: Its first pictures were blurred by a mirror polished wrong by a fiftieth of the width of a hair. Astronauts fitted it with glasses in 1993. It has since shown us how old the universe is, and that its growth is speeding up.
