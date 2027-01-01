@@ -20,6 +20,8 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(b: Bundle?) { super.onCreate(b); window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON); WindowCompat.setDecorFitsSystemWindows(window, false); hide(); setContent { Screen(vm) { c -> GLSurfaceView(c).apply { setEGLContextClientVersion(3); setEGLConfigChooser(8, 8, 8, 0, 24, 0); preserveEGLContextOnPause = true; setRenderer(Painter(vm)); view = this; val g = this; fun fit(k: Float) { val m = c.resources.displayMetrics; val w = maxOf(m.widthPixels, m.heightPixels); val h = minOf(m.widthPixels, m.heightPixels); val s = k * minOf(1f, 1080f / h); if (s < .99f) g.holder.setFixedSize((w * s).toInt(), (h * s).toInt()) }; fit(vm.share); vm.resize = { k -> g.post { fit(k) } } } } } }
     private fun hide() { WindowInsetsControllerCompat(window, window.decorView).apply { hide(WindowInsetsCompat.Type.systemBars()); systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE } }
     override fun onWindowFocusChanged(f: Boolean) { super.onWindowFocusChanged(f); if (f) hide() }
+    override fun onNewIntent(i: android.content.Intent) { super.onNewIntent(i); val w = vm.w
+        i.getStringExtra("go")?.let { vm.go(w.byId[it]!!) }; i.getStringExtra("pick")?.let { vm.aim(w.byId[it]!!) }; i.getStringExtra("ride")?.let { vm.ride(w.byId[it]!!, 299792.458) }; i.getStringExtra("page")?.let { vm.page = com.spyderrex.solarsystem.ui.Page.valueOf(it) }; android.util.Log.i("SolTest", "fps ${vm.hud.fps} ${vm.hud.mode} near ${vm.hud.near} tgt ${vm.hud.target} clean ${vm.clean} v ${vm.hud.speed}") }
     override fun onResume() { super.onResume(); view?.onResume(); vm.sound.play() }
     override fun onPause() { super.onPause(); view?.onPause(); vm.sound.pause() }
 }
