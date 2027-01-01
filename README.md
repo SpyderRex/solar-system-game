@@ -1,4 +1,4 @@
-# Solar System
+# Solar Exploration
 
 Fly through the real solar system, at its true size. Android, Kotlin, OpenGL ES 3.
 

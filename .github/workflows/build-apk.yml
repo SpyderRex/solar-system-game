@@ -24,10 +24,10 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon assembleRelease
           mkdir -p out
-          cp app/build/outputs/apk/release/*.apk out/SolarSystem.apk
+          cp app/build/outputs/apk/release/*.apk out/SolarExploration.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: solarsystem-apk
-          path: out/SolarSystem.apk
+          name: solarexploration-apk
+          path: out/SolarExploration.apk

@@ -17,6 +17,7 @@ class Renderer(val f: Flight, open: (String) -> InputStream, load: (String, Int)
     private lateinit var body: Prog; private lateinit var sunP: Prog; private lateinit var mesh: Prog; private lateinit var ring: Prog; private lateinit var dot: Prog; private lateinit var glow: Prog; private lateinit var line: Prog; private lateinit var skyP: Prog
     private val quad = Pile(2, Triple(0, 2, 0)); private val annulus = Pile(2, Triple(0, 2, 0)); private val D = arrayOf(Triple(0, 3, 0), Triple(1, 3, 3), Triple(2, 4, 6), Triple(3, 1, 10))
     private val stars = Pile(11, *D); private val points = Pile(11, *D); private val smalls = Pile(11, *D); private val satPile = Pile(11, *D); private val figs = Pile(4, Triple(0, 4, 0)); private val orbits = HashMap<Body, Pair<Pile, DoubleArray>>()
+    private var frameT = 0.016
     private var W = 1; private var H = 1; private var time = 0.0; private val P = FloatArray(16); var fov = Math.toRadians(50.0); var zoom = 1.0; private var tanV = 1.0; private var asp = 1.0
     private var R = V3.X; private var U = V3.Z; private var B = V3.Y; private var eye = V3.O
     @Volatile var tags: List<Tag> = emptyList(); @Volatile var error: String? = null
@@ -30,7 +31,7 @@ class Renderer(val f: Flight, open: (String) -> InputStream, load: (String, Int)
 
     fun created() {
         body = Prog(Shaders.BODY_VS, Shaders.BODY_FS); sunP = Prog(Shaders.BODY_VS, Shaders.SUN_FS); mesh = Prog(Shaders.MESH_VS, Shaders.MESH_FS); ring = Prog(Shaders.RING_VS, Shaders.RING_FS); dot = Prog(Shaders.DOT_VS, Shaders.DOT_FS); glow = Prog(Shaders.GLOW_VS, Shaders.GLOW_FS); line = Prog(Shaders.LINE_VS, Shaders.LINE_FS); skyP = Prog(Shaders.BODY_VS, Shaders.SKY_FS)
-        maps.reset(); shapes.reset(); for (p in listOf(quad, annulus, stars, points, smalls, satPile, figs)) p.reset(); orbits.clear(); smallT = Double.NaN; satT = Double.NaN
+        maps.reset(); shapes.reset(); for (p in listOf(quad, annulus, stars, points, smalls, satPile, figs, dustPile)) p.reset(); orbits.clear(); smallT = Double.NaN; satT = Double.NaN
         quad.set(floatArrayOf(-1f, -1f, 1f, -1f, -1f, 1f, 1f, 1f), 4); val a = FloatArray(2 * 2 * 361); for (i in 0..360) { val t = (i * PI / 180).toFloat(); a[i * 4] = t; a[i * 4 + 1] = 0f; a[i * 4 + 2] = t; a[i * 4 + 3] = 1f }; annulus.set(a, 722)
         val s = w.sky; val b = FloatArray(s.n * 11); for (i in 0 until s.n) { val m = s.mag[i]; val br = 10f.pow(-.16f * m); val c = tint(s.ci[i]); b[i * 11] = s.dir[i * 3]; b[i * 11 + 1] = s.dir[i * 3 + 1]; b[i * 11 + 2] = s.dir[i * 3 + 2]; for (k in 0..2) b[i * 11 + 6 + k] = c[k]; b[i * 11 + 9] = min(1f, .13f + br * 1.6f); b[i * 11 + 10] = (1.75f + 3.9f * br).coerceAtMost(8f) }; stars.set(b, s.n)
         val fg = w.figures.flatMap { q -> (0 until q.seg.size / 3).flatMap { i -> listOf(q.seg[i * 3], q.seg[i * 3 + 1], q.seg[i * 3 + 2], 1f) } }.toFloatArray(); figs.set(fg, fg.size / 4)
@@ -42,7 +43,7 @@ class Renderer(val f: Flight, open: (String) -> InputStream, load: (String, Int)
     private fun screen(v: V3): FloatArray? { val q = view(v); if (q.z >= -1e-12) return null; return floatArrayOf((.5 + .5 * q.x / (-q.z * tanV * asp)).toFloat(), (.5 - .5 * q.y / (-q.z * tanV)).toFloat()) }
 
     fun draw(dt: Double) {
-        time += dt; while (true) (post.poll() ?: break)()
+        time += dt; frameT = dt; while (true) (post.poll() ?: break)()
         maps.most = opt.map; maps.frame(); shapes.frame()
         for (b in w.bodies) if (b.kind != Kind.MOON) w.pos(b); val at = f.abs
         for (b in w.bodies) if (b.kind == Kind.MOON) { val c = b.parent?.let { w.pos(it) }; if (c != null && ((c - at).len() < (if (b.parent!!.big > 20000) 9e7 else if (b.parent.big > 1000) 6e6 else 1e6) || b === f.target || b === f.focus)) w.pos(b) else b.stamp = -1 }
@@ -54,7 +55,7 @@ class Renderer(val f: Flight, open: (String) -> InputStream, load: (String, Int)
     }
 
     private fun camera() {
-        eye = f.abs; eyeAt = eye; val lk = Quat.axis(f.q.rot(V3.Z), f.lookYaw); val q1 = lk * f.q; val q = Quat.axis(q1.rot(V3.Y), f.lookPitch) * q1; val fw = q.rot(V3.X); U = q.rot(V3.Z); R = -q.rot(V3.Y); B = -fw
+        eye = f.abs; eyeAt = eye; val lk = Quat.axis(f.camQ.rot(V3.Z), f.lookYaw); val q1 = lk * f.camQ; val q = Quat.axis(q1.rot(V3.Y), f.lookPitch) * q1; val fw = q.rot(V3.X); U = q.rot(V3.Z); R = -q.rot(V3.Y); B = -fw
         asp = W.toDouble() / H; tanV = tan(fov / 2) / zoom; java.util.Arrays.fill(P, 0f); P[0] = (1 / (tanV * asp)).toFloat(); P[5] = (1 / tanV).toFloat(); P[10] = -1f; P[11] = -1f; P[14] = 0f
     }
     private fun pv(k: Double = 1.0): FloatArray { val a = R; val b = U; val c = B; val px = P[0]; val py = P[5]; return floatArrayOf((a.x * px).toFloat(), (b.x * py).toFloat(), 0f, (-c.x).toFloat(), (a.y * px).toFloat(), (b.y * py).toFloat(), 0f, (-c.y).toFloat(), (a.z * px).toFloat(), (b.z * py).toFloat(), 0f, (-c.z).toFloat(), 0f, 0f, 0f, 0f) }
@@ -167,11 +168,19 @@ class Renderer(val f: Flight, open: (String) -> InputStream, load: (String, Int)
     private data class Tail(val dir: V3, val len: Double, val wd: Double, val col: FloatArray)
 
     private var shipQ = Quat.I
+    private val dust = Array(64) { DoubleArray(4) }; private val dustPile = Pile(4, Triple(0, 4, 0)); private val dustA = FloatArray(64 * 8); private val rnd = java.util.Random(5)
+    /** Flecks that fly past, so that you can feel how fast you're going. */
+    private fun streaks() {
+        val fw = f.fwd; val v = 14 + 330 * f.thrust * f.thrust; val len = .25 + v * .035; val sd = f.side; val u = f.up
+        for (i in dust.indices) { val d = dust[i]; if (d[3] <= 0) { val a = rnd.nextDouble() * 2 * PI; val r = 9 + rnd.nextDouble() * 48; val k = 40 + rnd.nextDouble() * 230; val p = fw * k + sd * (cos(a) * r) + u * (sin(a) * r); d[0] = p.x; d[1] = p.y; d[2] = p.z; d[3] = .3 + rnd.nextDouble() } else { val m = v * frameT; d[0] -= fw.x * m; d[1] -= fw.y * m; d[2] -= fw.z * m; if (d[0] * fw.x + d[1] * fw.y + d[2] * fw.z < -6) d[3] = 0.0 }
+            val o = i * 8; val b = (d[3] * (.18 + f.thrust * .5)).toFloat(); dustA[o] = d[0].toFloat(); dustA[o + 1] = d[1].toFloat(); dustA[o + 2] = d[2].toFloat(); dustA[o + 3] = b; dustA[o + 4] = (d[0] + fw.x * len).toFloat(); dustA[o + 5] = (d[1] + fw.y * len).toFloat(); dustA[o + 6] = (d[2] + fw.z * len).toFloat(); dustA[o + 7] = b * .15f }
+        dustPile.set(dustA, 128); G.glBlendFunc(G.GL_ONE, G.GL_ONE); line.use(); line.m4("uPV", pv()); line.v("uOff", V3.O); line.f("uW", 1f); line.f4("uCol", .75f, .86f, 1f, .8f); dustPile.draw(G.GL_LINES)
+    }
     private fun ship() {
         for (b in w.bodies) if (b.kind == Kind.COMET) comet(b); for (b in f.extra) if (b.kind == Kind.COMET) comet(b)
         val sh = shapes.get("rocket") ?: return; val orb = f.mode == Mode.ORBIT; val bob = sin(time * .7) * .12
         val want = if (orb) Quat.look(-B * .30 + R * .92 + U * .12, U) else f.q; shipQ = if (orb) shipQ.to(want, .08) else if (f.mode == Mode.TRIP) shipQ.to(want, .2) else shipQ.to(want, .35); var q = shipQ; q = (Quat.axis(q.rot(V3.X), f.bank) * q).unit(); val dist = if (orb) 64.0 else 46.0; val at = -B * dist - U * (dist * tan(fov / 2) * (if (orb) .56 else .42) + bob) + R * (if (orb) dist * .0 else 0.0)
-        if (zoom > 1.6) return; val m = M3(q.rot(V3.X), q.rot(V3.Y), q.rot(V3.Z)); val L = (-eye).unit(); var lit = 1.0; for (b in listOf(f.near, system())) { if (b.kind == Kind.STAR) continue; val c = (w.pos(b) ?: continue) - eye; val a = c dot L; if (a > 0 && (c - L * a).len() < b.mean) lit = 0.0 }
+        if (!orb) streaks(); if (zoom > 1.6) return; val m = M3(q.rot(V3.X), q.rot(V3.Y), q.rot(V3.Z)); val L = (-eye).unit(); var lit = 1.0; for (b in listOf(f.near, system())) { if (b.kind == Kind.STAR) continue; val c = (w.pos(b) ?: continue) - eye; val a = c dot L; if (a > 0 && (c - L * a).len() < b.mean) lit = 0.0 }
         val near = f.near; val c = w.pos(near)!! - eye; val fill = ((near.big / c.len()).pow(2) * .8).coerceAtMost(.6) * (if (near.kind == Kind.STAR) 0.0 else max(0.0, (-c).unit() dot L) + .05); val S = 6.4
         val z0 = P[0]; val z5 = P[5]; P[0] *= (1 / zoom).toFloat(); P[5] *= (1 / zoom).toFloat()
         G.glEnable(G.GL_DEPTH_TEST); G.glClear(G.GL_DEPTH_BUFFER_BIT); G.glDisable(G.GL_BLEND); mesh.use(); mesh.m4("uM", mat(m, at, S, 2.0, 20.0)); mesh.v("uS", V3(1.0, 1.0, 1.0)); mesh.v("uL", m.into(L)); mesh.v("uEye", m.into(-at) * (1 / S)); mesh.i("uNOcc", 0); mesh.f("uTex", 0f); mesh.f("uRock", 0f); mesh.f("uOct", 0f); mesh.f("uK", 1f); mesh.f("uShiny", .9f); val cb = (if (lit > 0) 1.2f else .05f); mesh.c("uTint", floatArrayOf(cb, cb, cb)); mesh.f("uAmb", (.10 + fill * .5).toFloat() / max(cb, .2f)); mesh.v("uGlowC", V3.O); mesh.f("uSunA", 0f); mesh.v("uShTint", V3.O); shapes.draw(sh); G.glDisable(G.GL_DEPTH_TEST); G.glEnable(G.GL_BLEND); G.glBlendFunc(G.GL_ONE, G.GL_ONE)
